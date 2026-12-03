@@ -1,0 +1,85 @@
+name: Captura diaria y página
+
+# Cada día descarga la foto de precios de la CRE, la guarda en la rama `datos`,
+# recalcula los KPIs y publica la página en GitHub Pages.
+# Capturar es idempotente: si se corre dos veces el mismo día, la segunda foto reemplaza a la primera,
+# y si nada cambió no se hace commit.
+on:
+  schedule:
+    - cron: "0 14 * * *" # 08:00 en Ciudad de México
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["src/**", "web/**", "pyproject.toml", ".github/workflows/actualizar.yml"]
+
+permissions:
+  contents: write # commit en la rama `datos`
+  pages: write
+  id-token: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Abrir la rama datos en historial/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin datos > /dev/null; then
+            git fetch --depth=1 origin datos:datos
+            git worktree add historial datos
+          else
+            git worktree add --orphan -b datos historial
+          fi
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar
+        run: pip install .
+
+      # Límites municipales del INEGI (~55 MB): se descargan una vez y quedan en caché.
+      - uses: actions/cache@v6
+        with:
+          path: cache
+          key: inegi-mg-2025-12
+
+      - name: Capturar
+        run: python -m gasolina_mx capturar --historial historial
+
+      - name: Procesar
+        run: python -m gasolina_mx procesar --historial historial --cache cache --salida salida
+
+      - name: Guardar historial y resultados en la rama datos
+        run: |
+          rm -rf historial/resultados
+          cp -r salida/resultados historial/resultados
+          cd historial
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sin cambios en los datos."
+          else
+            git commit -q -m "datos: captura $(tail -n 1 manifiesto.csv | cut -d, -f1)"
+            git push origin datos
+          fi
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: salida/sitio
+
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v5
