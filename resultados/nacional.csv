@@ -1,0 +1,4 @@
+﻿producto,estaciones,mediana,promedio,p10,p90,minimo,maximo,tope,arriba_tope,pct_arriba
+regular,13777,23.99,23.69,22.98,24.45,15.94,29.39,24.0,1832,13.3
+premium,12976,28.79,28.58,27.35,29.99,17.44,31.99,,0,
+diesel,10454,27.0,26.98,26.84,27.39,16.88,30.99,27.0,1386,13.26
