@@ -1,0 +1,19 @@
+# Entorno
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Datos locales: el historial vive en la rama `datos`, la geometría en caché
+historial/
+cache/
+salida/
+*.duckdb
+
+# Secretos
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
