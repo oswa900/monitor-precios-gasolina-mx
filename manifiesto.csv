@@ -1,2 +1,3 @@
 fecha,captura_utc,sha256_precios,sha256_estaciones,filas_precios,estaciones_con_precio,estaciones_catalogo,archivo_precios,archivo_estaciones
 2026-12-03,2026-12-03T19:58:59Z,e2adcc94deaff9ea23324747800e62f09c72b1a2b6ecabddb6989f0764c8e0d1,5ae336eec0553aafcf359041b55bc2183e7f38e61d51874b9291acb919efa765,37389,13832,15053,precios/2026/2026-12-03.parquet,estaciones/2026-12-03.parquet
+2026-12-04,2026-12-04T21:45:10Z,0d6c1380686ebba9845aabee5de78770a4d4ef11b22701834793410be70055d1,7cfcd16535351e5be01a92683772c9816f664c87a66c767d9a57ca9c4f9886a6,37384,13830,15053,precios/2026/2026-12-04.parquet,estaciones/2026-12-04.parquet
