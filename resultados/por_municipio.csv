@@ -1,7 +1,7 @@
 ﻿cvegeo,municipio,estado,producto,estaciones,mediana,minimo,maximo,arriba_tope,pct_arriba,ordenable
 01001,Aguascalientes,Aguascalientes,diesel,88,27.0,25.99,27.99,8,9.09,True
 01001,Aguascalientes,Aguascalientes,premium,133,28.99,27.84,29.99,0,,True
-01001,Aguascalientes,Aguascalientes,regular,132,23.99,22.89,24.99,4,3.03,True
+01001,Aguascalientes,Aguascalientes,regular,132,23.99,22.99,24.99,4,3.03,True
 01002,Asientos,Aguascalientes,diesel,6,26.99,26.99,27.0,0,0.0,False
 01002,Asientos,Aguascalientes,premium,5,28.8,28.25,28.95,0,,False
 01002,Asientos,Aguascalientes,regular,6,23.88,23.75,23.99,0,0.0,False
@@ -34,10 +34,10 @@
 01011,San Francisco de los Romo,Aguascalientes,regular,9,23.99,23.85,24.0,0,0.0,False
 02001,Ensenada,Baja California,diesel,42,25.39,25.25,26.99,0,0.0,True
 02001,Ensenada,Baja California,premium,69,27.99,26.69,29.49,0,,True
-02001,Ensenada,Baja California,regular,73,22.99,21.79,24.79,2,2.74,True
+02001,Ensenada,Baja California,regular,73,22.99,21.85,24.79,2,2.74,True
 02002,Mexicali,Baja California,diesel,126,25.39,24.69,26.99,0,0.0,True
-02002,Mexicali,Baja California,premium,202,26.99,21.0,28.99,0,,True
-02002,Mexicali,Baja California,regular,218,22.2,20.39,25.69,1,0.46,True
+02002,Mexicali,Baja California,premium,202,26.99,25.58,28.99,0,,True
+02002,Mexicali,Baja California,regular,218,22.2,20.39,23.99,0,0.0,True
 02003,Tecate,Baja California,diesel,21,25.99,25.37,26.99,0,0.0,True
 02003,Tecate,Baja California,premium,24,28.89,26.45,28.99,0,,True
 02003,Tecate,Baja California,regular,24,22.99,21.75,23.99,0,0.0,True
@@ -52,15 +52,15 @@
 02006,San Quintín,Baja California,regular,17,24.79,23.99,25.0,14,82.35,True
 02007,San Felipe,Baja California,diesel,7,26.99,26.49,28.99,1,14.29,False
 02007,San Felipe,Baja California,premium,7,28.99,27.99,28.99,0,,False
-02007,San Felipe,Baja California,regular,8,23.84,23.49,25.49,1,12.5,False
-03001,Comondú,Baja California Sur,diesel,15,27.79,27.0,27.99,13,86.67,True
+02007,San Felipe,Baja California,regular,8,23.99,23.49,25.49,1,12.5,False
+03001,Comondú,Baja California Sur,diesel,15,27.99,27.0,27.99,13,86.67,True
 03001,Comondú,Baja California Sur,premium,20,29.14,28.35,30.5,0,,True
-03001,Comondú,Baja California Sur,regular,24,24.19,23.49,24.5,16,66.67,True
+03001,Comondú,Baja California Sur,regular,24,24.19,23.97,24.5,17,70.83,True
 03002,Mulegé,Baja California Sur,diesel,15,28.59,26.99,30.9,14,93.33,True
 03002,Mulegé,Baja California Sur,premium,13,29.89,29.0,30.5,0,,True
 03002,Mulegé,Baja California Sur,regular,17,24.95,23.99,25.5,16,94.12,True
 03003,La Paz,Baja California Sur,diesel,48,27.0,26.99,27.99,9,18.75,True
-03003,La Paz,Baja California Sur,premium,65,28.89,28.15,30.5,0,,True
+03003,La Paz,Baja California Sur,premium,65,28.8,28.15,30.5,0,,True
 03003,La Paz,Baja California Sur,regular,68,23.99,22.97,24.5,24,35.29,True
 03008,Los Cabos,Baja California Sur,diesel,55,27.3,26.99,27.99,28,50.91,True
 03008,Los Cabos,Baja California Sur,premium,67,29.69,28.59,31.36,0,,True
@@ -73,7 +73,7 @@
 04001,Calkiní,Campeche,regular,7,24.39,23.84,24.39,5,71.43,False
 04002,Campeche,Campeche,diesel,34,27.0,26.99,27.0,0,0.0,True
 04002,Campeche,Campeche,premium,36,28.79,27.99,28.99,0,,True
-04002,Campeche,Campeche,regular,37,23.99,23.99,24.39,5,13.51,True
+04002,Campeche,Campeche,regular,37,23.99,23.7,24.39,5,13.51,True
 04003,Carmen,Campeche,diesel,31,27.0,26.99,27.89,2,6.45,True
 04003,Carmen,Campeche,premium,32,28.59,26.99,29.02,0,,True
 04003,Carmen,Campeche,regular,34,23.99,23.49,24.49,4,11.76,True
@@ -130,7 +130,7 @@
 05009,Francisco I. Madero,Coahuila de Zaragoza,regular,6,23.99,23.99,23.99,0,0.0,False
 05010,Frontera,Coahuila de Zaragoza,diesel,7,27.0,26.99,27.5,1,14.29,False
 05010,Frontera,Coahuila de Zaragoza,premium,13,29.99,26.98,29.99,0,,True
-05010,Frontera,Coahuila de Zaragoza,regular,13,23.99,23.9,24.3,5,38.46,True
+05010,Frontera,Coahuila de Zaragoza,regular,13,23.99,23.9,24.3,6,46.15,True
 05011,General Cepeda,Coahuila de Zaragoza,diesel,2,27.0,27.0,27.0,0,0.0,False
 05011,General Cepeda,Coahuila de Zaragoza,regular,1,23.99,23.99,23.99,0,0.0,False
 05012,Guerrero,Coahuila de Zaragoza,diesel,1,26.03,26.03,26.03,0,0.0,False
@@ -142,8 +142,8 @@
 05017,Matamoros,Coahuila de Zaragoza,premium,14,28.49,24.1,29.99,0,,True
 05017,Matamoros,Coahuila de Zaragoza,regular,15,23.99,23.59,24.49,1,6.67,True
 05018,Monclova,Coahuila de Zaragoza,diesel,31,27.0,26.48,28.8,12,38.71,True
-05018,Monclova,Coahuila de Zaragoza,premium,54,29.73,23.99,29.99,0,,True
-05018,Monclova,Coahuila de Zaragoza,regular,54,24.19,23.3,24.29,33,61.11,True
+05018,Monclova,Coahuila de Zaragoza,premium,54,29.6,23.99,29.99,0,,True
+05018,Monclova,Coahuila de Zaragoza,regular,54,24.19,23.3,24.49,33,61.11,True
 05019,Morelos,Coahuila de Zaragoza,diesel,3,28.98,23.92,28.99,2,66.67,False
 05019,Morelos,Coahuila de Zaragoza,premium,3,28.97,24.5,28.98,0,,False
 05019,Morelos,Coahuila de Zaragoza,regular,3,26.98,22.66,26.99,2,66.67,False
@@ -171,18 +171,18 @@
 05027,Ramos Arizpe,Coahuila de Zaragoza,regular,33,23.99,23.79,24.69,7,21.21,True
 05028,Sabinas,Coahuila de Zaragoza,diesel,7,27.0,27.0,27.0,0,0.0,False
 05028,Sabinas,Coahuila de Zaragoza,premium,13,29.91,28.89,29.99,0,,True
-05028,Sabinas,Coahuila de Zaragoza,regular,13,23.99,23.99,24.29,1,7.69,True
+05028,Sabinas,Coahuila de Zaragoza,regular,13,23.99,23.99,24.49,1,7.69,True
 05029,Sacramento,Coahuila de Zaragoza,premium,1,28.0,28.0,28.0,0,,False
 05029,Sacramento,Coahuila de Zaragoza,regular,1,23.99,23.99,23.99,0,0.0,False
 05030,Saltillo,Coahuila de Zaragoza,diesel,46,26.99,26.05,27.99,7,15.22,True
-05030,Saltillo,Coahuila de Zaragoza,premium,106,29.99,25.39,29.99,0,,True
+05030,Saltillo,Coahuila de Zaragoza,premium,106,29.99,25.49,29.99,0,,True
 05030,Saltillo,Coahuila de Zaragoza,regular,107,23.99,22.99,24.59,34,31.78,True
 05031,San Buenaventura,Coahuila de Zaragoza,diesel,2,27.19,26.99,27.39,1,50.0,False
 05031,San Buenaventura,Coahuila de Zaragoza,premium,5,29.89,28.99,29.99,0,,False
 05031,San Buenaventura,Coahuila de Zaragoza,regular,5,23.99,23.99,24.29,1,20.0,False
-05032,San Juan de Sabinas,Coahuila de Zaragoza,diesel,3,27.0,23.99,27.0,0,0.0,False
+05032,San Juan de Sabinas,Coahuila de Zaragoza,diesel,3,27.0,27.0,27.0,0,0.0,False
 05032,San Juan de Sabinas,Coahuila de Zaragoza,premium,5,29.2,29.1,29.99,0,,False
-05032,San Juan de Sabinas,Coahuila de Zaragoza,regular,5,23.99,23.99,27.0,1,20.0,False
+05032,San Juan de Sabinas,Coahuila de Zaragoza,regular,5,23.99,23.99,23.99,0,0.0,False
 05033,San Pedro,Coahuila de Zaragoza,diesel,11,26.99,26.99,27.99,1,9.09,True
 05033,San Pedro,Coahuila de Zaragoza,premium,13,29.79,28.3,29.79,0,,True
 05033,San Pedro,Coahuila de Zaragoza,regular,13,23.99,23.85,24.49,3,23.08,True
@@ -276,8 +276,8 @@
 07023,Chamula,Chiapas,diesel,2,26.99,26.99,26.99,0,0.0,False
 07023,Chamula,Chiapas,premium,2,27.94,27.89,27.99,0,,False
 07023,Chamula,Chiapas,regular,2,23.6,23.49,23.72,0,0.0,False
-07027,Chiapa de Corzo,Chiapas,diesel,10,27.0,26.9,27.0,0,0.0,True
-07027,Chiapa de Corzo,Chiapas,premium,10,28.18,27.63,28.3,0,,True
+07027,Chiapa de Corzo,Chiapas,diesel,10,27.0,26.5,27.0,0,0.0,True
+07027,Chiapa de Corzo,Chiapas,premium,10,28.18,27.63,28.65,0,,True
 07027,Chiapa de Corzo,Chiapas,regular,10,23.83,23.35,23.97,0,0.0,True
 07029,Chicoasén,Chiapas,diesel,1,27.0,27.0,27.0,0,0.0,False
 07029,Chicoasén,Chiapas,premium,1,28.99,28.99,28.99,0,,False
@@ -320,7 +320,7 @@
 07050,La Libertad,Chiapas,diesel,1,27.0,27.0,27.0,0,0.0,False
 07050,La Libertad,Chiapas,premium,1,28.59,28.59,28.59,0,,False
 07050,La Libertad,Chiapas,regular,1,23.99,23.99,23.99,0,0.0,False
-07051,Mapastepec,Chiapas,diesel,3,27.0,26.99,29.99,1,33.33,False
+07051,Mapastepec,Chiapas,diesel,3,26.99,26.99,27.0,0,0.0,False
 07051,Mapastepec,Chiapas,premium,3,29.13,28.99,29.75,0,,False
 07051,Mapastepec,Chiapas,regular,4,23.99,23.99,23.99,0,0.0,False
 07052,Las Margaritas,Chiapas,diesel,3,26.39,26.38,26.39,0,0.0,False
@@ -367,7 +367,7 @@
 07078,San Cristóbal de las Casas,Chiapas,premium,18,28.27,27.15,28.99,0,,True
 07078,San Cristóbal de las Casas,Chiapas,regular,18,23.76,22.99,24.0,0,0.0,True
 07079,San Fernando,Chiapas,diesel,3,27.0,27.0,27.0,0,0.0,False
-07079,San Fernando,Chiapas,premium,3,28.99,28.89,29.09,0,,False
+07079,San Fernando,Chiapas,premium,3,28.99,28.99,29.09,0,,False
 07079,San Fernando,Chiapas,regular,3,23.99,23.99,23.99,0,0.0,False
 07080,Siltepec,Chiapas,diesel,1,27.0,27.0,27.0,0,0.0,False
 07080,Siltepec,Chiapas,regular,1,23.99,23.99,23.99,0,0.0,False
@@ -403,7 +403,7 @@
 07099,La Trinitaria,Chiapas,regular,5,23.29,22.0,23.9,0,0.0,False
 07101,Tuxtla Gutiérrez,Chiapas,diesel,56,27.0,26.95,27.0,0,0.0,True
 07101,Tuxtla Gutiérrez,Chiapas,premium,77,28.39,25.2,28.99,0,,True
-07101,Tuxtla Gutiérrez,Chiapas,regular,77,23.95,22.55,23.99,0,0.0,True
+07101,Tuxtla Gutiérrez,Chiapas,regular,77,23.94,22.55,23.99,0,0.0,True
 07102,Tuxtla Chico,Chiapas,diesel,3,25.35,24.95,25.38,0,0.0,False
 07102,Tuxtla Chico,Chiapas,premium,4,27.42,26.75,27.99,0,,False
 07102,Tuxtla Chico,Chiapas,regular,4,23.29,22.95,23.54,0,0.0,False
@@ -480,7 +480,7 @@
 08018,Cusihuiriachi,Chihuahua,premium,1,27.99,27.99,27.99,0,,False
 08018,Cusihuiriachi,Chihuahua,regular,1,23.99,23.99,23.99,0,0.0,False
 08019,Chihuahua,Chihuahua,diesel,85,26.99,26.48,27.49,1,1.18,True
-08019,Chihuahua,Chihuahua,premium,134,28.99,25.99,29.99,0,,True
+08019,Chihuahua,Chihuahua,premium,134,28.99,26.39,29.99,0,,True
 08019,Chihuahua,Chihuahua,regular,135,23.99,22.83,24.59,17,12.59,True
 08021,Delicias,Chihuahua,diesel,23,26.99,25.99,27.0,0,0.0,True
 08021,Delicias,Chihuahua,premium,28,28.07,26.99,29.19,0,,True
@@ -580,8 +580,8 @@
 08065,Urique,Chihuahua,diesel,2,27.9,27.0,28.8,1,50.0,False
 08065,Urique,Chihuahua,regular,2,26.4,25.8,27.0,2,100.0,False
 09002,Azcapotzalco,Ciudad de México,diesel,14,26.99,26.48,27.19,2,14.29,True
-09002,Azcapotzalco,Ciudad de México,premium,20,28.84,27.65,29.49,0,,True
-09002,Azcapotzalco,Ciudad de México,regular,20,23.99,23.39,24.39,3,15.0,True
+09002,Azcapotzalco,Ciudad de México,premium,20,28.84,27.8,29.49,0,,True
+09002,Azcapotzalco,Ciudad de México,regular,20,23.99,23.35,24.39,3,15.0,True
 09003,Coyoacán,Ciudad de México,diesel,8,27.0,26.9,27.0,0,0.0,False
 09003,Coyoacán,Ciudad de México,premium,26,28.77,24.99,29.89,0,,True
 09003,Coyoacán,Ciudad de México,regular,26,23.99,22.59,23.99,0,0.0,True
@@ -623,25 +623,28 @@
 09016,Miguel Hidalgo,Ciudad de México,premium,32,28.99,27.69,29.98,0,,True
 09016,Miguel Hidalgo,Ciudad de México,regular,33,23.99,22.99,24.69,2,6.06,True
 09017,Venustiano Carranza,Ciudad de México,diesel,13,26.99,26.89,27.0,0,0.0,True
-09017,Venustiano Carranza,Ciudad de México,premium,31,28.79,27.79,29.19,0,,True
+09017,Venustiano Carranza,Ciudad de México,premium,32,28.74,27.79,29.19,0,,True
 09017,Venustiano Carranza,Ciudad de México,regular,32,23.99,22.59,24.29,2,6.25,True
 10001,Canatlán,Durango,diesel,3,26.99,26.99,26.99,0,0.0,False
 10001,Canatlán,Durango,premium,3,29.09,28.99,29.19,0,,False
 10001,Canatlán,Durango,regular,3,23.99,23.99,23.99,0,0.0,False
-10004,Cuencamé,Durango,diesel,7,27.69,26.99,28.1,5,71.43,False
+10004,Cuencamé,Durango,diesel,7,27.79,26.99,28.1,5,71.43,False
 10004,Cuencamé,Durango,premium,6,29.49,28.49,29.59,0,,False
 10004,Cuencamé,Durango,regular,7,23.99,23.99,24.69,3,42.86,False
 10005,Durango,Durango,diesel,54,26.99,26.4,27.27,1,1.85,True
 10005,Durango,Durango,premium,73,28.99,28.38,29.89,0,,True
-10005,Durango,Durango,regular,75,23.99,23.34,24.49,3,4.0,True
+10005,Durango,Durango,regular,75,23.99,23.33,24.49,3,4.0,True
 10006,General Simón Bolívar,Durango,diesel,1,27.99,27.99,27.99,1,100.0,False
 10006,General Simón Bolívar,Durango,regular,1,24.75,24.75,24.75,1,100.0,False
-10007,Gómez Palacio,Durango,diesel,46,26.99,26.66,27.99,8,17.39,True
+10007,Gómez Palacio,Durango,diesel,46,26.99,26.75,27.99,8,17.39,True
 10007,Gómez Palacio,Durango,premium,51,29.79,28.49,29.99,0,,True
 10007,Gómez Palacio,Durango,regular,54,23.99,22.95,24.79,16,29.63,True
 10008,Guadalupe Victoria,Durango,diesel,6,27.35,27.0,27.35,5,83.33,False
 10008,Guadalupe Victoria,Durango,premium,5,28.72,28.7,28.73,0,,False
 10008,Guadalupe Victoria,Durango,regular,6,24.4,24.4,24.4,6,100.0,False
+10010,Hidalgo,Durango,diesel,1,28.0,28.0,28.0,1,100.0,False
+10010,Hidalgo,Durango,premium,1,30.25,30.25,30.25,0,,False
+10010,Hidalgo,Durango,regular,1,24.5,24.5,24.5,1,100.0,False
 10011,Indé,Durango,diesel,1,27.9,27.9,27.9,1,100.0,False
 10011,Indé,Durango,premium,1,29.9,29.9,29.9,0,,False
 10011,Indé,Durango,regular,1,24.35,24.35,24.35,1,100.0,False
@@ -658,7 +661,8 @@
 10016,Nombre de Dios,Durango,diesel,3,27.0,26.99,27.0,0,0.0,False
 10016,Nombre de Dios,Durango,premium,3,29.4,29.39,29.5,0,,False
 10016,Nombre de Dios,Durango,regular,3,23.99,23.99,24.0,0,0.0,False
-10017,Ocampo,Durango,diesel,1,27.0,27.0,27.0,0,0.0,False
+10017,Ocampo,Durango,diesel,2,27.5,27.0,28.0,1,50.0,False
+10017,Ocampo,Durango,premium,1,30.25,30.25,30.25,0,,False
 10017,Ocampo,Durango,regular,1,24.0,24.0,24.0,0,0.0,False
 10018,El Oro,Durango,diesel,3,27.8,27.8,28.4,3,100.0,False
 10018,El Oro,Durango,premium,2,30.25,30.25,30.25,0,,False
@@ -674,8 +678,8 @@
 10023,Pueblo Nuevo,Durango,diesel,5,27.49,27.18,27.99,5,100.0,False
 10023,Pueblo Nuevo,Durango,premium,5,29.2,27.0,29.49,0,,False
 10023,Pueblo Nuevo,Durango,regular,5,24.0,24.0,24.29,1,20.0,False
-10024,Rodeo,Durango,diesel,2,27.85,27.85,27.85,2,100.0,False
-10024,Rodeo,Durango,premium,2,28.7,28.7,28.7,0,,False
+10024,Rodeo,Durango,diesel,2,27.9,27.9,27.9,2,100.0,False
+10024,Rodeo,Durango,premium,2,28.95,28.95,28.95,0,,False
 10024,Rodeo,Durango,regular,2,24.4,24.4,24.4,2,100.0,False
 10027,San Juan de Guadalupe,Durango,diesel,1,27.99,27.99,27.99,1,100.0,False
 10027,San Juan de Guadalupe,Durango,regular,1,24.75,24.75,24.75,1,100.0,False
@@ -731,7 +735,7 @@
 11008,Manuel Doblado,Guanajuato,premium,4,29.45,28.8,29.99,0,,False
 11008,Manuel Doblado,Guanajuato,regular,4,23.89,23.8,24.99,1,25.0,False
 11009,Comonfort,Guanajuato,diesel,6,27.0,26.99,27.0,0,0.0,False
-11009,Comonfort,Guanajuato,premium,5,28.8,27.99,28.87,0,,False
+11009,Comonfort,Guanajuato,premium,5,28.8,27.99,28.98,0,,False
 11009,Comonfort,Guanajuato,regular,6,23.92,23.38,24.0,0,0.0,False
 11010,Coroneo,Guanajuato,diesel,2,26.86,26.72,27.0,0,0.0,False
 11010,Coroneo,Guanajuato,premium,2,28.16,27.47,28.84,0,,False
@@ -763,16 +767,16 @@
 11019,Jerécuaro,Guanajuato,diesel,5,26.99,26.6,27.0,0,0.0,False
 11019,Jerécuaro,Guanajuato,premium,5,28.42,27.87,28.9,0,,False
 11019,Jerécuaro,Guanajuato,regular,5,23.4,22.98,23.95,0,0.0,False
-11020,León,Guanajuato,diesel,126,27.0,26.49,27.0,0,0.0,True
+11020,León,Guanajuato,diesel,127,27.0,26.49,27.0,0,0.0,True
 11020,León,Guanajuato,premium,178,29.99,25.6,29.99,0,,True
-11020,León,Guanajuato,regular,180,23.99,22.49,24.99,2,1.11,True
+11020,León,Guanajuato,regular,180,23.99,22.49,24.99,11,6.11,True
 11021,Moroleón,Guanajuato,diesel,4,26.99,26.99,27.0,0,0.0,False
 11021,Moroleón,Guanajuato,premium,4,28.5,28.4,29.99,0,,False
 11021,Moroleón,Guanajuato,regular,4,23.73,23.7,24.99,1,25.0,False
 11022,Ocampo,Guanajuato,diesel,2,27.18,27.0,27.35,1,50.0,False
 11022,Ocampo,Guanajuato,premium,1,29.19,29.19,29.19,0,,False
 11022,Ocampo,Guanajuato,regular,2,23.99,23.99,23.99,0,0.0,False
-11023,Pénjamo,Guanajuato,diesel,18,27.0,26.49,27.0,0,0.0,True
+11023,Pénjamo,Guanajuato,diesel,18,27.0,26.84,27.0,0,0.0,True
 11023,Pénjamo,Guanajuato,premium,16,29.68,28.05,29.99,0,,True
 11023,Pénjamo,Guanajuato,regular,18,23.99,22.97,24.0,0,0.0,True
 11024,Pueblo Nuevo,Guanajuato,diesel,3,27.0,27.0,27.0,0,0.0,False
@@ -789,7 +793,7 @@
 11027,Salamanca,Guanajuato,regular,45,23.99,22.39,24.99,3,6.67,True
 11028,Salvatierra,Guanajuato,diesel,7,26.99,26.95,27.5,1,14.29,False
 11028,Salvatierra,Guanajuato,premium,6,28.94,28.5,29.39,0,,False
-11028,Salvatierra,Guanajuato,regular,7,23.99,23.0,23.99,0,0.0,False
+11028,Salvatierra,Guanajuato,regular,7,23.99,23.8,23.99,0,0.0,False
 11029,San Diego de la Unión,Guanajuato,diesel,3,27.0,27.0,27.0,0,0.0,False
 11029,San Diego de la Unión,Guanajuato,premium,3,28.79,28.59,28.8,0,,False
 11029,San Diego de la Unión,Guanajuato,regular,4,23.99,23.79,24.99,1,25.0,False
@@ -812,9 +816,9 @@
 11035,Santa Cruz de Juventino Rosas,Guanajuato,regular,6,23.99,22.99,23.99,0,0.0,False
 11036,Santiago Maravatío,Guanajuato,diesel,1,26.99,26.99,26.99,0,0.0,False
 11036,Santiago Maravatío,Guanajuato,regular,1,23.98,23.98,23.98,0,0.0,False
-11037,Silao de la Victoria,Guanajuato,diesel,27,27.0,26.39,27.99,1,3.7,True
+11037,Silao de la Victoria,Guanajuato,diesel,27,27.0,26.39,27.98,2,7.41,True
 11037,Silao de la Victoria,Guanajuato,premium,27,29.99,26.99,29.99,0,,True
-11037,Silao de la Victoria,Guanajuato,regular,27,23.99,22.39,24.99,2,7.41,True
+11037,Silao de la Victoria,Guanajuato,regular,27,23.99,22.39,24.99,3,11.11,True
 11038,Tarandacuao,Guanajuato,diesel,2,27.5,27.5,27.5,2,100.0,False
 11038,Tarandacuao,Guanajuato,premium,1,28.95,28.95,28.95,0,,False
 11038,Tarandacuao,Guanajuato,regular,2,23.99,23.99,24.0,0,0.0,False
@@ -912,7 +916,7 @@
 12036,Igualapa,Guerrero,premium,1,29.45,29.45,29.45,0,,False
 12036,Igualapa,Guerrero,regular,1,23.99,23.99,23.99,0,0.0,False
 12038,Zihuatanejo de Azueta,Guerrero,diesel,10,27.0,27.0,28.69,3,30.0,True
-12038,Zihuatanejo de Azueta,Guerrero,premium,12,28.58,28.5,28.98,0,,True
+12038,Zihuatanejo de Azueta,Guerrero,premium,12,28.65,28.5,28.98,0,,True
 12038,Zihuatanejo de Azueta,Guerrero,regular,11,23.95,23.75,23.99,0,0.0,True
 12039,Juan R. Escudero,Guerrero,diesel,1,27.0,27.0,27.0,0,0.0,False
 12039,Juan R. Escudero,Guerrero,premium,1,29.49,29.49,29.49,0,,False
@@ -995,7 +999,7 @@
 12077,Marquelia,Guerrero,diesel,2,27.32,27.19,27.45,2,100.0,False
 12077,Marquelia,Guerrero,premium,2,29.97,29.45,30.49,0,,False
 12077,Marquelia,Guerrero,regular,2,23.99,23.99,23.99,0,0.0,False
-12080,Juchitán,Guerrero,diesel,1,24.45,24.45,24.45,0,0.0,False
+12080,Juchitán,Guerrero,diesel,1,27.45,27.45,27.45,1,100.0,False
 12080,Juchitán,Guerrero,premium,1,29.45,29.45,29.45,0,,False
 12080,Juchitán,Guerrero,regular,1,23.99,23.99,23.99,0,0.0,False
 12082,Las Vigas,Guerrero,diesel,1,27.09,27.09,27.09,1,100.0,False
@@ -1034,7 +1038,7 @@
 13010,Atitalaquia,Hidalgo,premium,2,28.79,28.59,28.99,0,,False
 13010,Atitalaquia,Hidalgo,regular,2,23.99,23.99,23.99,0,0.0,False
 13011,Atlapexco,Hidalgo,diesel,2,27.1,27.0,27.2,1,50.0,False
-13011,Atlapexco,Hidalgo,premium,2,28.07,28.05,28.09,0,,False
+13011,Atlapexco,Hidalgo,premium,2,28.12,28.05,28.19,0,,False
 13011,Atlapexco,Hidalgo,regular,2,23.99,23.99,24.0,0,0.0,False
 13012,Atotonilco el Grande,Hidalgo,diesel,3,26.98,25.99,26.98,0,0.0,False
 13012,Atotonilco el Grande,Hidalgo,premium,3,28.39,28.39,28.39,0,,False
@@ -1093,7 +1097,7 @@
 13034,Lolotla,Hidalgo,premium,1,28.49,28.49,28.49,0,,False
 13034,Lolotla,Hidalgo,regular,1,23.99,23.99,23.99,0,0.0,False
 13035,Metepec,Hidalgo,diesel,2,27.0,27.0,27.0,0,0.0,False
-13035,Metepec,Hidalgo,premium,1,27.65,27.65,27.65,0,,False
+13035,Metepec,Hidalgo,premium,1,27.79,27.79,27.79,0,,False
 13035,Metepec,Hidalgo,regular,2,23.78,23.78,23.78,0,0.0,False
 13036,San Agustín Metzquititlán,Hidalgo,diesel,2,27.0,27.0,27.0,0,0.0,False
 13036,San Agustín Metzquititlán,Hidalgo,premium,2,28.2,27.9,28.5,0,,False
@@ -1155,7 +1159,7 @@
 13061,Tepeapulco,Hidalgo,regular,5,23.77,23.75,23.99,0,0.0,False
 13063,Tepeji del Río de Ocampo,Hidalgo,diesel,8,26.99,26.99,27.0,0,0.0,False
 13063,Tepeji del Río de Ocampo,Hidalgo,premium,8,28.08,27.8,28.99,0,,False
-13063,Tepeji del Río de Ocampo,Hidalgo,regular,9,23.65,23.49,23.99,0,0.0,False
+13063,Tepeji del Río de Ocampo,Hidalgo,regular,9,23.69,23.49,23.99,0,0.0,False
 13064,Tepetitlán,Hidalgo,diesel,1,26.79,26.79,26.79,0,0.0,False
 13064,Tepetitlán,Hidalgo,premium,1,27.69,27.69,27.69,0,,False
 13064,Tepetitlán,Hidalgo,regular,1,22.99,22.99,22.99,0,0.0,False
@@ -1193,18 +1197,18 @@
 13077,Tulancingo de Bravo,Hidalgo,premium,29,27.79,27.45,29.29,0,,True
 13077,Tulancingo de Bravo,Hidalgo,regular,29,23.79,22.91,24.49,2,6.9,True
 13081,Zacualtipán de Ángeles,Hidalgo,diesel,2,28.48,27.0,29.95,1,50.0,False
-13081,Zacualtipán de Ángeles,Hidalgo,premium,2,28.99,28.99,29.0,0,,False
+13081,Zacualtipán de Ángeles,Hidalgo,premium,2,29.2,28.99,29.4,0,,False
 13081,Zacualtipán de Ángeles,Hidalgo,regular,2,23.96,23.94,23.99,0,0.0,False
 13082,Zapotlán de Juárez,Hidalgo,diesel,5,26.99,26.84,27.0,0,0.0,False
 13082,Zapotlán de Juárez,Hidalgo,premium,5,29.29,27.79,29.99,0,,False
 13082,Zapotlán de Juárez,Hidalgo,regular,5,23.99,23.39,24.69,2,40.0,False
 13083,Zempoala,Hidalgo,diesel,8,26.99,26.85,27.0,0,0.0,False
-13083,Zempoala,Hidalgo,premium,7,27.65,27.39,29.99,0,,False
-13083,Zempoala,Hidalgo,regular,8,23.44,23.19,24.49,1,12.5,False
+13083,Zempoala,Hidalgo,premium,7,27.65,27.53,29.99,0,,False
+13083,Zempoala,Hidalgo,regular,8,23.51,23.19,24.49,1,12.5,False
 13084,Zimapán,Hidalgo,diesel,4,27.39,27.27,27.49,4,100.0,False
 13084,Zimapán,Hidalgo,premium,4,29.39,28.83,29.49,0,,False
 13084,Zimapán,Hidalgo,regular,4,24.17,23.99,24.29,3,75.0,False
-14001,Acatic,Jalisco,diesel,6,26.9,26.79,27.49,1,16.67,False
+14001,Acatic,Jalisco,diesel,6,26.9,26.79,27.0,0,0.0,False
 14001,Acatic,Jalisco,premium,6,29.17,28.82,29.49,0,,False
 14001,Acatic,Jalisco,regular,6,23.99,23.55,24.0,0,0.0,False
 14002,Acatlán de Juárez,Jalisco,diesel,8,27.0,26.99,27.99,2,25.0,False
@@ -1259,9 +1263,9 @@
 14022,Cihuatlán,Jalisco,diesel,5,27.0,26.99,27.0,0,0.0,False
 14022,Cihuatlán,Jalisco,premium,5,28.93,28.79,28.94,0,,False
 14022,Cihuatlán,Jalisco,regular,5,23.99,23.97,23.99,0,0.0,False
-14023,Zapotlán el Grande,Jalisco,diesel,14,27.0,26.99,27.59,6,42.86,True
+14023,Zapotlán el Grande,Jalisco,diesel,14,27.0,26.99,27.59,3,21.43,True
 14023,Zapotlán el Grande,Jalisco,premium,14,29.89,29.88,29.99,0,,True
-14023,Zapotlán el Grande,Jalisco,regular,14,24.0,23.99,24.38,5,35.71,True
+14023,Zapotlán el Grande,Jalisco,regular,14,24.0,23.99,24.2,2,14.29,True
 14024,Cocula,Jalisco,diesel,3,27.0,27.0,27.0,0,0.0,False
 14024,Cocula,Jalisco,premium,3,29.99,29.49,29.99,0,,False
 14024,Cocula,Jalisco,regular,3,23.99,23.99,23.99,0,0.0,False
@@ -1287,9 +1291,9 @@
 14036,Etzatlán,Jalisco,diesel,2,26.95,26.89,27.0,0,0.0,False
 14036,Etzatlán,Jalisco,premium,2,29.3,29.25,29.35,0,,False
 14036,Etzatlán,Jalisco,regular,2,23.98,23.98,23.99,0,0.0,False
-14037,El Grullo,Jalisco,diesel,3,27.49,27.0,27.5,2,66.67,False
+14037,El Grullo,Jalisco,diesel,3,27.0,27.0,27.5,1,33.33,False
 14037,El Grullo,Jalisco,premium,3,29.95,29.89,29.99,0,,False
-14037,El Grullo,Jalisco,regular,3,24.39,24.0,24.49,2,66.67,False
+14037,El Grullo,Jalisco,regular,3,24.0,24.0,24.49,1,33.33,False
 14039,Guadalajara,Jalisco,diesel,70,26.99,24.13,27.09,1,1.43,True
 14039,Guadalajara,Jalisco,premium,141,29.49,26.99,29.99,0,,True
 14039,Guadalajara,Jalisco,regular,145,23.99,22.99,24.59,7,4.83,True
@@ -1365,18 +1369,18 @@
 14065,Pihuamo,Jalisco,diesel,1,27.0,27.0,27.0,0,0.0,False
 14065,Pihuamo,Jalisco,premium,1,29.1,29.1,29.1,0,,False
 14065,Pihuamo,Jalisco,regular,1,23.99,23.99,23.99,0,0.0,False
-14066,Poncitlán,Jalisco,diesel,8,27.0,26.96,27.99,3,37.5,False
+14066,Poncitlán,Jalisco,diesel,8,26.99,26.96,27.99,2,25.0,False
 14066,Poncitlán,Jalisco,premium,8,29.89,29.5,29.99,0,,False
 14066,Poncitlán,Jalisco,regular,8,23.99,23.88,23.99,0,0.0,False
 14067,Puerto Vallarta,Jalisco,diesel,29,27.95,26.99,27.99,18,62.07,True
-14067,Puerto Vallarta,Jalisco,premium,40,29.99,27.39,30.75,0,,True
-14067,Puerto Vallarta,Jalisco,regular,40,24.49,23.49,24.95,29,72.5,True
+14067,Puerto Vallarta,Jalisco,premium,40,29.99,27.99,30.75,0,,True
+14067,Puerto Vallarta,Jalisco,regular,40,24.49,23.79,24.95,29,72.5,True
 14068,Villa Purificación,Jalisco,diesel,1,27.0,27.0,27.0,0,0.0,False
 14068,Villa Purificación,Jalisco,premium,1,29.8,29.8,29.8,0,,False
 14068,Villa Purificación,Jalisco,regular,1,24.0,24.0,24.0,0,0.0,False
 14069,Quitupan,Jalisco,diesel,2,28.35,28.2,28.5,2,100.0,False
 14069,Quitupan,Jalisco,premium,1,29.8,29.8,29.8,0,,False
-14069,Quitupan,Jalisco,regular,2,24.7,24.6,24.8,2,100.0,False
+14069,Quitupan,Jalisco,regular,2,24.85,24.8,24.9,2,100.0,False
 14070,El Salto,Jalisco,diesel,23,27.0,26.99,27.0,0,0.0,True
 14070,El Salto,Jalisco,premium,22,29.67,28.89,29.99,0,,True
 14070,El Salto,Jalisco,regular,23,23.99,23.49,24.0,0,0.0,True
@@ -1456,11 +1460,11 @@
 14096,Tizapán el Alto,Jalisco,premium,2,29.74,29.59,29.89,0,,False
 14096,Tizapán el Alto,Jalisco,regular,2,23.99,23.99,23.99,0,0.0,False
 14097,Tlajomulco de Zúñiga,Jalisco,diesel,61,26.99,26.85,27.99,2,3.28,True
-14097,Tlajomulco de Zúñiga,Jalisco,premium,71,29.39,23.9,29.99,0,,True
+14097,Tlajomulco de Zúñiga,Jalisco,premium,71,29.39,27.9,29.99,0,,True
 14097,Tlajomulco de Zúñiga,Jalisco,regular,74,23.99,22.99,24.99,4,5.41,True
-14098,San Pedro Tlaquepaque,Jalisco,diesel,52,26.99,26.79,27.69,2,3.85,True
-14098,San Pedro Tlaquepaque,Jalisco,premium,65,29.65,27.0,29.99,0,,True
-14098,San Pedro Tlaquepaque,Jalisco,regular,65,23.99,22.99,24.59,4,6.15,True
+14098,San Pedro Tlaquepaque,Jalisco,diesel,51,26.99,26.79,27.69,2,3.92,True
+14098,San Pedro Tlaquepaque,Jalisco,premium,64,29.65,27.0,29.99,0,,True
+14098,San Pedro Tlaquepaque,Jalisco,regular,64,23.99,22.99,24.59,4,6.25,True
 14099,Tolimán,Jalisco,diesel,1,27.59,27.59,27.59,1,100.0,False
 14099,Tolimán,Jalisco,premium,1,29.99,29.99,29.99,0,,False
 14099,Tolimán,Jalisco,regular,1,24.5,24.5,24.5,1,100.0,False
@@ -1468,18 +1472,18 @@
 14100,Tomatlán,Jalisco,premium,3,29.45,29.45,29.45,0,,False
 14100,Tomatlán,Jalisco,regular,4,23.99,23.99,23.99,0,0.0,False
 14101,Tonalá,Jalisco,diesel,43,26.99,25.98,27.0,0,0.0,True
-14101,Tonalá,Jalisco,premium,53,29.25,28.25,29.99,0,,True
+14101,Tonalá,Jalisco,premium,53,29.29,28.25,29.99,0,,True
 14101,Tonalá,Jalisco,regular,55,23.99,22.99,24.99,3,5.45,True
-14102,Tonaya,Jalisco,diesel,1,27.49,27.49,27.49,1,100.0,False
+14102,Tonaya,Jalisco,diesel,1,27.0,27.0,27.0,0,0.0,False
 14102,Tonaya,Jalisco,premium,1,29.99,29.99,29.99,0,,False
-14102,Tonaya,Jalisco,regular,1,24.49,24.49,24.49,1,100.0,False
+14102,Tonaya,Jalisco,regular,1,24.0,24.0,24.0,0,0.0,False
 14103,Tonila,Jalisco,diesel,1,27.0,27.0,27.0,0,0.0,False
 14103,Tonila,Jalisco,regular,1,23.85,23.85,23.85,0,0.0,False
 14104,Totatiche,Jalisco,diesel,1,27.0,27.0,27.0,0,0.0,False
 14104,Totatiche,Jalisco,premium,1,29.0,29.0,29.0,0,,False
 14104,Totatiche,Jalisco,regular,1,23.99,23.99,23.99,0,0.0,False
 14105,Tototlán,Jalisco,diesel,3,27.0,26.99,27.0,0,0.0,False
-14105,Tototlán,Jalisco,premium,3,29.95,29.89,29.99,0,,False
+14105,Tototlán,Jalisco,premium,3,29.98,29.89,29.99,0,,False
 14105,Tototlán,Jalisco,regular,3,23.99,23.99,23.99,0,0.0,False
 14106,Tuxcacuesco,Jalisco,diesel,1,27.59,27.59,27.59,1,100.0,False
 14106,Tuxcacuesco,Jalisco,premium,1,29.99,29.99,29.99,0,,False
@@ -1487,15 +1491,15 @@
 14107,Tuxcueca,Jalisco,diesel,3,26.99,26.98,27.0,0,0.0,False
 14107,Tuxcueca,Jalisco,premium,3,29.59,29.49,29.59,0,,False
 14107,Tuxcueca,Jalisco,regular,3,23.99,23.98,23.99,0,0.0,False
-14108,Tuxpan,Jalisco,diesel,5,27.48,26.99,27.99,4,80.0,False
+14108,Tuxpan,Jalisco,diesel,5,27.0,26.99,27.99,2,40.0,False
 14108,Tuxpan,Jalisco,premium,5,29.89,29.88,29.99,0,,False
-14108,Tuxpan,Jalisco,regular,5,24.39,23.99,24.39,3,60.0,False
+14108,Tuxpan,Jalisco,regular,5,24.0,23.99,24.39,1,20.0,False
 14109,Unión de San Antonio,Jalisco,diesel,3,26.99,26.99,27.0,0,0.0,False
 14109,Unión de San Antonio,Jalisco,premium,3,29.64,28.2,29.74,0,,False
 14109,Unión de San Antonio,Jalisco,regular,3,23.99,23.99,23.99,0,0.0,False
-14110,Unión de Tula,Jalisco,diesel,3,27.0,27.0,27.49,1,33.33,False
+14110,Unión de Tula,Jalisco,diesel,3,27.49,27.0,27.49,2,66.67,False
 14110,Unión de Tula,Jalisco,premium,3,29.96,29.96,29.96,0,,False
-14110,Unión de Tula,Jalisco,regular,3,24.0,24.0,24.49,1,33.33,False
+14110,Unión de Tula,Jalisco,regular,3,24.49,24.0,24.49,2,66.67,False
 14111,Valle de Guadalupe,Jalisco,diesel,2,27.31,27.24,27.39,2,100.0,False
 14111,Valle de Guadalupe,Jalisco,premium,2,29.61,29.24,29.99,0,,False
 14111,Valle de Guadalupe,Jalisco,regular,2,24.49,23.99,24.99,1,50.0,False
@@ -1513,7 +1517,7 @@
 14115,Villa Guerrero,Jalisco,regular,1,23.99,23.99,23.99,0,0.0,False
 14116,Villa Hidalgo,Jalisco,diesel,3,27.0,27.0,27.0,0,0.0,False
 14116,Villa Hidalgo,Jalisco,premium,3,29.0,28.99,29.1,0,,False
-14116,Villa Hidalgo,Jalisco,regular,4,24.0,23.7,24.0,0,0.0,False
+14116,Villa Hidalgo,Jalisco,regular,4,23.85,23.49,24.0,0,0.0,False
 14117,Cañadas de Obregón,Jalisco,diesel,1,26.99,26.99,26.99,0,0.0,False
 14117,Cañadas de Obregón,Jalisco,regular,1,23.99,23.99,23.99,0,0.0,False
 14118,Yahualica de González Gallo,Jalisco,diesel,3,27.0,27.0,27.0,0,0.0,False
@@ -1524,8 +1528,8 @@
 14119,Zacoalco de Torres,Jalisco,regular,1,24.0,24.0,24.0,0,0.0,False
 14120,Zapopan,Jalisco,diesel,65,26.99,26.69,27.99,2,3.08,True
 14120,Zapopan,Jalisco,premium,122,29.49,26.2,29.99,0,,True
-14120,Zapopan,Jalisco,regular,122,23.99,23.19,24.59,6,4.92,True
-14121,Zapotiltic,Jalisco,diesel,6,27.19,26.99,27.59,3,50.0,False
+14120,Zapopan,Jalisco,regular,122,23.99,23.29,24.59,6,4.92,True
+14121,Zapotiltic,Jalisco,diesel,6,26.99,26.99,27.69,2,33.33,False
 14121,Zapotiltic,Jalisco,premium,5,29.88,29.88,29.99,0,,False
 14121,Zapotiltic,Jalisco,regular,6,23.99,23.99,24.39,2,33.33,False
 14122,Zapotitlán de Vadillo,Jalisco,diesel,1,27.0,27.0,27.0,0,0.0,False
@@ -1544,7 +1548,7 @@
 15001,Acambay de Ruíz Castañeda,México,premium,5,28.84,28.35,28.84,0,,False
 15001,Acambay de Ruíz Castañeda,México,regular,5,23.99,23.97,23.99,0,0.0,False
 15002,Acolman,México,diesel,12,26.99,26.95,27.25,3,25.0,True
-15002,Acolman,México,premium,13,28.49,27.65,29.49,0,,True
+15002,Acolman,México,premium,13,28.49,27.39,29.49,0,,True
 15002,Acolman,México,regular,14,23.97,23.25,24.69,4,28.57,True
 15003,Aculco,México,diesel,5,27.0,27.0,27.0,0,0.0,False
 15003,Aculco,México,premium,5,28.39,28.19,29.49,0,,False
@@ -1574,10 +1578,10 @@
 15012,Atizapán,México,premium,3,28.69,28.39,28.69,0,,False
 15012,Atizapán,México,regular,3,23.94,23.94,23.99,0,0.0,False
 15013,Atizapán de Zaragoza,México,diesel,24,26.99,26.57,27.0,0,0.0,True
-15013,Atizapán de Zaragoza,México,premium,33,28.99,27.69,29.99,0,,True
+15013,Atizapán de Zaragoza,México,premium,33,28.99,27.77,29.99,0,,True
 15013,Atizapán de Zaragoza,México,regular,33,23.99,22.79,24.69,2,6.06,True
 15014,Atlacomulco,México,diesel,18,26.99,26.89,27.19,1,5.56,True
-15014,Atlacomulco,México,premium,21,28.69,26.99,29.99,0,,True
+15014,Atlacomulco,México,premium,21,28.5,26.99,29.99,0,,True
 15014,Atlacomulco,México,regular,21,23.99,22.69,23.99,0,0.0,True
 15015,Atlautla,México,diesel,1,26.9,26.9,26.9,0,0.0,False
 15015,Atlautla,México,premium,1,27.99,27.99,27.99,0,,False
@@ -1642,7 +1646,7 @@
 15037,Huixquilucan,México,diesel,19,27.0,26.99,27.0,0,0.0,True
 15037,Huixquilucan,México,premium,22,29.89,28.6,29.99,0,,True
 15037,Huixquilucan,México,regular,22,23.99,23.78,24.49,1,4.55,True
-15039,Ixtapaluca,México,diesel,18,26.99,26.86,27.0,0,0.0,True
+15039,Ixtapaluca,México,diesel,18,26.99,26.86,28.0,1,5.56,True
 15039,Ixtapaluca,México,premium,24,27.99,27.69,29.8,0,,True
 15039,Ixtapaluca,México,regular,26,23.59,22.59,23.99,0,0.0,True
 15040,Ixtapan de la Sal,México,diesel,3,26.99,26.99,26.99,0,0.0,False
@@ -1657,7 +1661,7 @@
 15044,Jaltenco,México,premium,1,28.99,28.99,28.99,0,,False
 15044,Jaltenco,México,regular,1,23.99,23.99,23.99,0,0.0,False
 15045,Jilotepec,México,diesel,13,27.0,26.79,27.0,0,0.0,True
-15045,Jilotepec,México,premium,14,28.27,23.99,28.65,0,,True
+15045,Jilotepec,México,premium,14,28.27,27.6,28.65,0,,True
 15045,Jilotepec,México,regular,14,23.99,23.34,23.99,0,0.0,True
 15046,Jilotzingo,México,diesel,1,26.99,26.99,26.99,0,0.0,False
 15046,Jilotzingo,México,premium,1,28.42,28.42,28.42,0,,False
@@ -1684,11 +1688,11 @@
 15053,Melchor Ocampo,México,premium,4,28.89,28.79,28.99,0,,False
 15053,Melchor Ocampo,México,regular,5,23.99,23.99,23.99,0,0.0,False
 15054,Metepec,México,diesel,21,26.99,26.89,27.39,1,4.76,True
-15054,Metepec,México,premium,33,28.39,27.73,29.99,0,,True
+15054,Metepec,México,premium,33,28.39,27.59,29.99,0,,True
 15054,Metepec,México,regular,33,23.67,22.87,23.99,0,0.0,True
 15055,Mexicaltzingo,México,diesel,3,26.99,26.94,26.99,0,0.0,False
-15055,Mexicaltzingo,México,premium,3,27.99,27.89,27.99,0,,False
-15055,Mexicaltzingo,México,regular,3,23.49,23.19,23.59,0,0.0,False
+15055,Mexicaltzingo,México,premium,3,27.99,27.59,27.99,0,,False
+15055,Mexicaltzingo,México,regular,3,23.19,22.99,23.59,0,0.0,False
 15056,Morelos,México,diesel,1,27.0,27.0,27.0,0,0.0,False
 15056,Morelos,México,premium,1,28.35,28.35,28.35,0,,False
 15056,Morelos,México,regular,1,23.95,23.95,23.95,0,0.0,False
@@ -1747,7 +1751,7 @@
 15078,Santo Tomás,México,premium,1,29.89,29.89,29.89,0,,False
 15078,Santo Tomás,México,regular,1,23.99,23.99,23.99,0,0.0,False
 15079,Soyaniquilpan de Juárez,México,diesel,4,27.0,26.99,27.0,0,0.0,False
-15079,Soyaniquilpan de Juárez,México,premium,4,28.23,23.99,28.7,0,,False
+15079,Soyaniquilpan de Juárez,México,premium,4,28.49,28.17,28.7,0,,False
 15079,Soyaniquilpan de Juárez,México,regular,4,23.79,23.55,23.99,0,0.0,False
 15080,Sultepec,México,diesel,1,26.99,26.99,26.99,0,0.0,False
 15080,Sultepec,México,regular,1,23.99,23.99,23.99,0,0.0,False
@@ -1757,7 +1761,7 @@
 15082,Tejupilco,México,diesel,3,26.99,26.99,27.0,0,0.0,False
 15082,Tejupilco,México,premium,2,28.95,28.95,28.95,0,,False
 15082,Tejupilco,México,regular,3,23.98,23.98,23.98,0,0.0,False
-15083,Temamatla,México,diesel,1,26.89,26.89,26.89,0,0.0,False
+15083,Temamatla,México,diesel,1,26.85,26.85,26.85,0,0.0,False
 15083,Temamatla,México,premium,1,27.69,27.69,27.69,0,,False
 15083,Temamatla,México,regular,1,23.29,23.29,23.29,0,0.0,False
 15084,Temascalapa,México,diesel,3,26.99,26.99,27.0,0,0.0,False
@@ -1818,13 +1822,13 @@
 15103,Tlalmanalco,México,premium,2,28.82,28.25,29.39,0,,False
 15103,Tlalmanalco,México,regular,2,24.34,23.99,24.69,1,50.0,False
 15104,Tlalnepantla de Baz,México,diesel,37,26.99,26.98,27.49,2,5.41,True
-15104,Tlalnepantla de Baz,México,premium,56,28.99,27.39,29.99,0,,True
+15104,Tlalnepantla de Baz,México,premium,56,28.99,27.89,29.99,0,,True
 15104,Tlalnepantla de Baz,México,regular,57,23.99,22.99,24.69,4,7.02,True
 15105,Tlatlaya,México,diesel,2,27.0,27.0,27.0,0,0.0,False
 15105,Tlatlaya,México,premium,2,29.35,29.35,29.35,0,,False
 15105,Tlatlaya,México,regular,2,23.99,23.99,23.99,0,0.0,False
 15106,Toluca,México,diesel,73,26.99,26.59,27.0,0,0.0,True
-15106,Toluca,México,premium,108,28.35,26.89,29.99,0,,True
+15106,Toluca,México,premium,108,28.35,26.79,29.99,0,,True
 15106,Toluca,México,regular,107,23.4,22.28,24.99,1,0.93,True
 15107,Tonatico,México,diesel,2,26.99,26.99,26.99,0,0.0,False
 15107,Tonatico,México,premium,2,29.1,28.81,29.39,0,,False
@@ -1869,7 +1873,7 @@
 15120,Zumpango,México,premium,20,28.35,27.49,28.99,0,,True
 15120,Zumpango,México,regular,21,23.39,22.89,23.99,0,0.0,True
 15121,Cuautitlán Izcalli,México,diesel,29,26.99,26.57,27.0,0,0.0,True
-15121,Cuautitlán Izcalli,México,premium,41,28.39,27.69,29.99,0,,True
+15121,Cuautitlán Izcalli,México,premium,41,28.39,27.74,29.99,0,,True
 15121,Cuautitlán Izcalli,México,regular,40,23.84,22.79,24.69,2,5.0,True
 15122,Valle de Chalco Solidaridad,México,diesel,18,26.99,25.9,27.0,0,0.0,True
 15122,Valle de Chalco Solidaridad,México,premium,19,27.79,25.9,28.74,0,,True
@@ -1930,7 +1934,7 @@
 16018,Copándaro,Michoacán de Ocampo,premium,3,28.89,28.79,28.98,0,,False
 16018,Copándaro,Michoacán de Ocampo,regular,3,23.99,23.88,23.99,0,0.0,False
 16019,Cotija,Michoacán de Ocampo,diesel,1,27.0,27.0,27.0,0,0.0,False
-16019,Cotija,Michoacán de Ocampo,premium,1,29.8,29.8,29.8,0,,False
+16019,Cotija,Michoacán de Ocampo,premium,1,29.85,29.85,29.85,0,,False
 16019,Cotija,Michoacán de Ocampo,regular,1,24.65,24.65,24.65,1,100.0,False
 16020,Cuitzeo,Michoacán de Ocampo,diesel,2,26.99,26.99,26.99,0,0.0,False
 16020,Cuitzeo,Michoacán de Ocampo,premium,2,28.96,28.49,29.44,0,,False
@@ -1964,7 +1968,7 @@
 16032,Erongarícuaro,Michoacán de Ocampo,regular,2,23.98,23.98,23.99,0,0.0,False
 16033,Gabriel Zamora,Michoacán de Ocampo,diesel,4,27.0,26.85,27.0,0,0.0,False
 16033,Gabriel Zamora,Michoacán de Ocampo,premium,4,29.99,28.6,29.99,0,,False
-16033,Gabriel Zamora,Michoacán de Ocampo,regular,5,24.99,22.98,24.99,4,80.0,False
+16033,Gabriel Zamora,Michoacán de Ocampo,regular,5,24.99,22.98,29.99,4,80.0,False
 16034,Hidalgo,Michoacán de Ocampo,diesel,14,27.0,26.69,27.0,0,0.0,True
 16034,Hidalgo,Michoacán de Ocampo,premium,17,28.99,25.44,30.0,0,,True
 16034,Hidalgo,Michoacán de Ocampo,regular,17,23.99,23.96,24.0,0,0.0,True
@@ -2001,7 +2005,7 @@
 16045,Jiquilpan,Michoacán de Ocampo,premium,6,29.59,29.44,29.99,0,,False
 16045,Jiquilpan,Michoacán de Ocampo,regular,7,24.64,23.95,24.8,4,57.14,False
 16046,Juárez,Michoacán de Ocampo,diesel,1,26.99,26.99,26.99,0,0.0,False
-16046,Juárez,Michoacán de Ocampo,premium,1,28.79,28.79,28.79,0,,False
+16046,Juárez,Michoacán de Ocampo,premium,1,28.89,28.89,28.89,0,,False
 16046,Juárez,Michoacán de Ocampo,regular,1,23.99,23.99,23.99,0,0.0,False
 16047,Jungapeo,Michoacán de Ocampo,diesel,2,26.99,26.99,26.99,0,0.0,False
 16047,Jungapeo,Michoacán de Ocampo,premium,2,29.34,28.69,29.99,0,,False
@@ -2099,8 +2103,8 @@
 16080,Senguio,Michoacán de Ocampo,premium,1,28.99,28.99,28.99,0,,False
 16080,Senguio,Michoacán de Ocampo,regular,1,24.0,24.0,24.0,0,0.0,False
 16082,Tacámbaro,Michoacán de Ocampo,diesel,8,27.0,27.0,27.0,0,0.0,False
-16082,Tacámbaro,Michoacán de Ocampo,premium,8,29.41,29.37,29.5,0,,False
-16082,Tacámbaro,Michoacán de Ocampo,regular,8,24.0,24.0,24.1,1,12.5,False
+16082,Tacámbaro,Michoacán de Ocampo,premium,8,29.9,29.87,29.95,0,,False
+16082,Tacámbaro,Michoacán de Ocampo,regular,8,24.5,24.5,24.6,8,100.0,False
 16083,Tancítaro,Michoacán de Ocampo,diesel,7,27.0,26.99,27.99,1,14.29,False
 16083,Tancítaro,Michoacán de Ocampo,premium,7,28.99,28.92,29.65,0,,False
 16083,Tancítaro,Michoacán de Ocampo,regular,7,23.99,23.83,24.0,0,0.0,False
@@ -2143,8 +2147,8 @@
 16096,Tumbiscatío,Michoacán de Ocampo,diesel,1,27.0,27.0,27.0,0,0.0,False
 16096,Tumbiscatío,Michoacán de Ocampo,regular,1,24.0,24.0,24.0,0,0.0,False
 16097,Turicato,Michoacán de Ocampo,diesel,2,27.0,27.0,27.0,0,0.0,False
-16097,Turicato,Michoacán de Ocampo,premium,2,29.52,29.49,29.55,0,,False
-16097,Turicato,Michoacán de Ocampo,regular,2,24.0,24.0,24.0,0,0.0,False
+16097,Turicato,Michoacán de Ocampo,premium,2,29.95,29.9,29.99,0,,False
+16097,Turicato,Michoacán de Ocampo,regular,2,24.5,24.5,24.5,2,100.0,False
 16098,Tuxpan,Michoacán de Ocampo,diesel,4,26.99,26.97,27.0,0,0.0,False
 16098,Tuxpan,Michoacán de Ocampo,premium,4,28.98,28.87,29.99,0,,False
 16098,Tuxpan,Michoacán de Ocampo,regular,4,23.99,23.97,23.99,0,0.0,False
@@ -2154,13 +2158,13 @@
 16100,Tzintzuntzan,Michoacán de Ocampo,diesel,2,26.94,26.89,26.99,0,0.0,False
 16100,Tzintzuntzan,Michoacán de Ocampo,premium,2,28.37,27.89,28.84,0,,False
 16100,Tzintzuntzan,Michoacán de Ocampo,regular,2,23.84,23.79,23.9,0,0.0,False
-16101,Tzitzio,Michoacán de Ocampo,diesel,1,27.0,27.0,27.0,0,0.0,False
+16101,Tzitzio,Michoacán de Ocampo,diesel,1,27.2,27.2,27.2,1,100.0,False
 16101,Tzitzio,Michoacán de Ocampo,premium,1,28.99,28.99,28.99,0,,False
 16101,Tzitzio,Michoacán de Ocampo,regular,1,23.99,23.99,23.99,0,0.0,False
 16102,Uruapan,Michoacán de Ocampo,diesel,38,26.99,26.84,27.49,6,15.79,True
 16102,Uruapan,Michoacán de Ocampo,premium,39,28.68,27.59,29.25,0,,True
 16102,Uruapan,Michoacán de Ocampo,regular,40,23.78,22.69,23.99,0,0.0,True
-16103,Venustiano Carranza,Michoacán de Ocampo,diesel,4,27.0,26.99,27.49,1,25.0,False
+16103,Venustiano Carranza,Michoacán de Ocampo,diesel,4,27.0,26.99,27.0,0,0.0,False
 16103,Venustiano Carranza,Michoacán de Ocampo,premium,4,29.55,28.99,29.99,0,,False
 16103,Venustiano Carranza,Michoacán de Ocampo,regular,4,24.3,23.9,24.89,2,50.0,False
 16104,Villamar,Michoacán de Ocampo,diesel,2,26.99,26.99,26.99,0,0.0,False
@@ -2251,7 +2255,7 @@
 17025,Tlaquiltenango,Morelos,premium,1,29.29,29.29,29.29,0,,False
 17025,Tlaquiltenango,Morelos,regular,1,23.99,23.99,23.99,0,0.0,False
 17026,Tlayacapan,Morelos,diesel,4,26.95,26.85,26.99,0,0.0,False
-17026,Tlayacapan,Morelos,premium,4,27.55,27.0,28.29,0,,False
+17026,Tlayacapan,Morelos,premium,4,27.55,27.0,28.19,0,,False
 17026,Tlayacapan,Morelos,regular,4,23.65,23.45,23.69,0,0.0,False
 17027,Totolapan,Morelos,diesel,1,26.99,26.99,26.99,0,0.0,False
 17027,Totolapan,Morelos,premium,1,27.9,27.9,27.9,0,,False
@@ -2276,7 +2280,7 @@
 18001,Acaponeta,Nayarit,diesel,4,27.39,26.99,27.89,2,50.0,False
 18001,Acaponeta,Nayarit,premium,6,29.29,27.99,29.79,0,,False
 18001,Acaponeta,Nayarit,regular,6,24.29,23.49,24.99,3,50.0,False
-18002,Ahuacatlán,Nayarit,diesel,2,27.24,27.0,27.49,1,50.0,False
+18002,Ahuacatlán,Nayarit,diesel,2,26.99,26.99,27.0,0,0.0,False
 18002,Ahuacatlán,Nayarit,premium,2,29.49,29.49,29.49,0,,False
 18002,Ahuacatlán,Nayarit,regular,2,24.09,23.99,24.19,1,50.0,False
 18003,Amatlán de Cañas,Nayarit,diesel,2,28.87,28.87,28.87,2,100.0,False
@@ -2291,7 +2295,7 @@
 18007,Jala,Nayarit,diesel,1,27.0,27.0,27.0,0,0.0,False
 18007,Jala,Nayarit,premium,1,29.59,29.59,29.59,0,,False
 18008,Xalisco,Nayarit,diesel,7,27.0,26.99,27.99,2,28.57,False
-18008,Xalisco,Nayarit,premium,8,29.49,28.99,30.23,0,,False
+18008,Xalisco,Nayarit,premium,8,29.49,28.99,30.45,0,,False
 18008,Xalisco,Nayarit,regular,8,23.99,23.69,24.99,1,12.5,False
 18010,Rosamorada,Nayarit,diesel,4,27.45,27.0,27.89,2,50.0,False
 18010,Rosamorada,Nayarit,premium,3,29.39,28.6,29.99,0,,False
@@ -2304,7 +2308,7 @@
 18014,Santa María del Oro,Nayarit,diesel,4,27.1,27.0,27.4,2,50.0,False
 18014,Santa María del Oro,Nayarit,premium,2,29.73,29.49,29.98,0,,False
 18014,Santa María del Oro,Nayarit,regular,4,24.34,23.99,24.99,3,75.0,False
-18015,Santiago Ixcuintla,Nayarit,diesel,12,27.92,27.0,28.35,10,83.33,True
+18015,Santiago Ixcuintla,Nayarit,diesel,12,27.89,27.0,28.35,10,83.33,True
 18015,Santiago Ixcuintla,Nayarit,premium,8,29.64,28.5,29.99,0,,False
 18015,Santiago Ixcuintla,Nayarit,regular,12,24.64,23.99,24.99,11,91.67,True
 18016,Tecuala,Nayarit,diesel,5,27.68,26.99,27.79,3,60.0,False
@@ -2319,24 +2323,24 @@
 18020,Bahía de Banderas,Nayarit,diesel,30,27.39,26.98,27.99,22,73.33,True
 18020,Bahía de Banderas,Nayarit,premium,32,29.84,28.89,29.99,0,,True
 18020,Bahía de Banderas,Nayarit,regular,33,24.0,22.99,24.89,14,42.42,True
-19001,Abasolo,Nuevo León,diesel,1,27.0,27.0,27.0,0,0.0,False
+19001,Abasolo,Nuevo León,diesel,1,27.49,27.49,27.49,1,100.0,False
 19001,Abasolo,Nuevo León,regular,1,23.99,23.99,23.99,0,0.0,False
 19004,Allende,Nuevo León,diesel,10,26.99,26.8,27.36,1,10.0,True
-19004,Allende,Nuevo León,premium,14,29.93,27.99,29.99,0,,True
+19004,Allende,Nuevo León,premium,14,29.93,24.49,29.99,0,,True
 19004,Allende,Nuevo León,regular,14,23.98,22.99,24.59,1,7.14,True
 19005,Anáhuac,Nuevo León,diesel,2,27.0,27.0,27.0,0,0.0,False
 19005,Anáhuac,Nuevo León,premium,2,29.3,29.3,29.3,0,,False
 19005,Anáhuac,Nuevo León,regular,2,23.99,23.99,23.99,0,0.0,False
 19006,Apodaca,Nuevo León,diesel,39,27.0,26.85,28.77,7,17.95,True
-19006,Apodaca,Nuevo León,premium,79,29.99,26.94,29.99,0,,True
+19006,Apodaca,Nuevo León,premium,79,29.99,26.99,29.99,0,,True
 19006,Apodaca,Nuevo León,regular,79,23.99,23.3,24.59,27,34.18,True
 19007,Aramberri,Nuevo León,diesel,3,27.1,27.1,27.15,3,100.0,False
 19007,Aramberri,Nuevo León,regular,3,24.15,24.1,24.15,3,100.0,False
 19008,Bustamante,Nuevo León,regular,1,24.99,24.99,24.99,1,100.0,False
 19009,Cadereyta Jiménez,Nuevo León,diesel,16,26.99,26.49,27.49,1,6.25,True
-19009,Cadereyta Jiménez,Nuevo León,premium,23,29.39,27.64,29.99,0,,True
+19009,Cadereyta Jiménez,Nuevo León,premium,23,28.99,27.64,29.99,0,,True
 19009,Cadereyta Jiménez,Nuevo León,regular,25,23.99,22.85,24.59,3,12.0,True
-19010,El Carmen,Nuevo León,diesel,2,27.0,27.0,27.0,0,0.0,False
+19010,El Carmen,Nuevo León,diesel,2,27.24,27.0,27.49,1,50.0,False
 19010,El Carmen,Nuevo León,premium,2,29.24,28.99,29.49,0,,False
 19010,El Carmen,Nuevo León,regular,2,23.99,23.99,23.99,0,0.0,False
 19011,Cerralvo,Nuevo León,diesel,3,27.0,27.0,27.0,0,0.0,False
@@ -2354,16 +2358,16 @@
 19017,Galeana,Nuevo León,diesel,7,27.0,26.99,27.49,2,28.57,False
 19017,Galeana,Nuevo León,premium,8,29.69,28.79,29.98,0,,False
 19017,Galeana,Nuevo León,regular,8,24.48,23.99,24.99,5,62.5,False
-19018,García,Nuevo León,diesel,22,27.0,26.99,27.49,1,4.55,True
-19018,García,Nuevo León,premium,27,29.99,28.5,29.99,0,,True
-19018,García,Nuevo León,regular,27,23.99,23.5,24.59,13,48.15,True
+19018,García,Nuevo León,diesel,23,27.0,26.99,27.49,1,4.35,True
+19018,García,Nuevo León,premium,28,29.99,28.5,29.99,0,,True
+19018,García,Nuevo León,regular,28,23.99,23.5,24.59,13,46.43,True
 19019,San Pedro Garza García,Nuevo León,diesel,5,27.0,26.99,27.0,0,0.0,False
 19019,San Pedro Garza García,Nuevo León,premium,10,29.99,29.89,29.99,0,,True
 19019,San Pedro Garza García,Nuevo León,regular,10,24.59,23.99,24.59,8,80.0,True
 19020,General Bravo,Nuevo León,diesel,3,27.0,26.99,27.0,0,0.0,False
 19020,General Bravo,Nuevo León,premium,2,28.74,28.74,28.75,0,,False
 19020,General Bravo,Nuevo León,regular,3,23.99,23.99,23.99,0,0.0,False
-19021,General Escobedo,Nuevo León,diesel,27,27.0,26.97,27.9,9,33.33,True
+19021,General Escobedo,Nuevo León,diesel,27,27.0,26.97,27.9,10,37.04,True
 19021,General Escobedo,Nuevo León,premium,47,29.99,28.27,29.99,0,,True
 19021,General Escobedo,Nuevo León,regular,47,23.99,23.33,24.99,20,42.55,True
 19022,General Terán,Nuevo León,diesel,2,26.98,26.98,26.98,0,0.0,False
@@ -2413,7 +2417,7 @@
 19045,Salinas Victoria,Nuevo León,diesel,2,27.0,27.0,27.0,0,0.0,False
 19045,Salinas Victoria,Nuevo León,premium,3,29.99,27.99,29.99,0,,False
 19045,Salinas Victoria,Nuevo León,regular,3,23.99,23.54,23.99,0,0.0,False
-19046,San Nicolás de los Garza,Nuevo León,diesel,22,27.0,26.99,28.77,1,4.55,True
+19046,San Nicolás de los Garza,Nuevo León,diesel,22,27.0,26.99,27.0,0,0.0,True
 19046,San Nicolás de los Garza,Nuevo León,premium,63,29.99,28.69,29.99,0,,True
 19046,San Nicolás de los Garza,Nuevo León,regular,63,23.99,22.99,24.69,23,36.51,True
 19047,Hidalgo,Nuevo León,diesel,1,27.99,27.99,27.99,1,100.0,False
@@ -2504,9 +2508,9 @@
 20067,Oaxaca de Juárez,Oaxaca,diesel,19,27.0,27.0,27.0,0,0.0,True
 20067,Oaxaca de Juárez,Oaxaca,premium,23,29.5,28.7,29.89,0,,True
 20067,Oaxaca de Juárez,Oaxaca,regular,23,24.0,23.95,24.0,0,0.0,True
-20068,Ocotlán de Morelos,Oaxaca,diesel,4,27.0,27.0,27.0,0,0.0,False
-20068,Ocotlán de Morelos,Oaxaca,premium,4,29.46,29.44,29.49,0,,False
-20068,Ocotlán de Morelos,Oaxaca,regular,4,23.99,23.99,23.99,0,0.0,False
+20068,Ocotlán de Morelos,Oaxaca,diesel,4,27.0,26.75,27.0,0,0.0,False
+20068,Ocotlán de Morelos,Oaxaca,premium,4,29.46,29.19,29.49,0,,False
+20068,Ocotlán de Morelos,Oaxaca,regular,4,23.99,23.74,23.99,0,0.0,False
 20072,San José del Progreso,Oaxaca,diesel,1,27.0,27.0,27.0,0,0.0,False
 20072,San José del Progreso,Oaxaca,premium,1,29.49,29.49,29.49,0,,False
 20072,San José del Progreso,Oaxaca,regular,1,23.99,23.99,23.99,0,0.0,False
@@ -2668,7 +2672,7 @@
 20364,Santa Catarina Juquila,Oaxaca,premium,2,30.23,29.58,30.89,0,,False
 20364,Santa Catarina Juquila,Oaxaca,regular,2,23.99,23.99,24.0,0,0.0,False
 20375,Santa Cruz Amilpas,Oaxaca,diesel,1,27.0,27.0,27.0,0,0.0,False
-20375,Santa Cruz Amilpas,Oaxaca,premium,1,29.45,29.45,29.45,0,,False
+20375,Santa Cruz Amilpas,Oaxaca,premium,1,29.5,29.5,29.5,0,,False
 20375,Santa Cruz Amilpas,Oaxaca,regular,1,24.0,24.0,24.0,0,0.0,False
 20377,Santa Cruz Itundujia,Oaxaca,diesel,1,29.54,29.54,29.54,1,100.0,False
 20377,Santa Cruz Itundujia,Oaxaca,premium,1,28.99,28.99,28.99,0,,False
@@ -2699,7 +2703,7 @@
 20409,Santa María del Tule,Oaxaca,diesel,1,27.0,27.0,27.0,0,0.0,False
 20409,Santa María del Tule,Oaxaca,premium,1,29.19,29.19,29.19,0,,False
 20409,Santa María del Tule,Oaxaca,regular,1,23.99,23.99,23.99,0,0.0,False
-20413,Santa María Huatulco,Oaxaca,diesel,4,27.49,27.0,28.01,2,50.0,False
+20413,Santa María Huatulco,Oaxaca,diesel,4,27.49,27.0,28.1,2,50.0,False
 20413,Santa María Huatulco,Oaxaca,premium,6,29.74,28.49,29.99,0,,False
 20413,Santa María Huatulco,Oaxaca,regular,6,23.99,23.99,24.0,0,0.0,False
 20418,Santa María Jalapa del Marqués,Oaxaca,diesel,1,27.5,27.5,27.5,1,100.0,False
@@ -2833,8 +2837,8 @@
 21025,Ayotoxco de Guerrero,Puebla,diesel,1,27.0,27.0,27.0,0,0.0,False
 21025,Ayotoxco de Guerrero,Puebla,regular,1,23.99,23.99,23.99,0,0.0,False
 21034,Coronango,Puebla,diesel,8,26.99,26.99,27.0,0,0.0,False
-21034,Coronango,Puebla,premium,7,28.49,27.89,29.29,0,,False
-21034,Coronango,Puebla,regular,8,23.99,23.64,24.69,1,12.5,False
+21034,Coronango,Puebla,premium,7,28.49,27.99,29.29,0,,False
+21034,Coronango,Puebla,regular,8,23.99,23.64,24.69,3,37.5,False
 21035,Coxcatlán,Puebla,diesel,1,26.99,26.99,26.99,0,0.0,False
 21035,Coxcatlán,Puebla,premium,1,28.55,28.55,28.55,0,,False
 21035,Coxcatlán,Puebla,regular,1,23.99,23.99,23.99,0,0.0,False
@@ -2842,10 +2846,10 @@
 21038,Cuapiaxtla de Madero,Puebla,premium,5,28.35,28.35,28.88,0,,False
 21038,Cuapiaxtla de Madero,Puebla,regular,5,23.79,23.7,23.99,0,0.0,False
 21041,Cuautlancingo,Puebla,diesel,10,26.99,26.95,27.71,1,10.0,True
-21041,Cuautlancingo,Puebla,premium,11,27.99,27.59,28.79,0,,True
+21041,Cuautlancingo,Puebla,premium,11,27.99,27.61,28.79,0,,True
 21041,Cuautlancingo,Puebla,regular,11,23.95,23.42,23.99,0,0.0,True
 21043,Cuetzalan del Progreso,Puebla,diesel,4,27.0,27.0,27.0,0,0.0,False
-21043,Cuetzalan del Progreso,Puebla,premium,4,28.86,28.81,28.99,0,,False
+21043,Cuetzalan del Progreso,Puebla,premium,4,28.86,28.7,28.99,0,,False
 21043,Cuetzalan del Progreso,Puebla,regular,4,23.99,23.99,23.99,0,0.0,False
 21044,Cuyoaco,Puebla,diesel,2,26.99,26.99,26.99,0,0.0,False
 21044,Cuyoaco,Puebla,regular,2,23.95,23.95,23.95,0,0.0,False
@@ -2897,9 +2901,9 @@
 21073,Huehuetlán el Chico,Puebla,diesel,2,27.0,27.0,27.0,0,0.0,False
 21073,Huehuetlán el Chico,Puebla,premium,2,28.98,28.98,28.99,0,,False
 21073,Huehuetlán el Chico,Puebla,regular,2,23.99,23.99,23.99,0,0.0,False
-21074,Huejotzingo,Puebla,diesel,13,26.99,26.55,27.0,0,0.0,True
+21074,Huejotzingo,Puebla,diesel,13,26.99,26.49,27.0,0,0.0,True
 21074,Huejotzingo,Puebla,premium,13,27.99,27.5,29.29,0,,True
-21074,Huejotzingo,Puebla,regular,13,23.91,22.85,23.99,0,0.0,True
+21074,Huejotzingo,Puebla,regular,13,23.89,22.85,23.99,0,0.0,True
 21075,Hueyapan,Puebla,diesel,1,27.0,27.0,27.0,0,0.0,False
 21075,Hueyapan,Puebla,premium,1,28.0,28.0,28.0,0,,False
 21075,Hueyapan,Puebla,regular,1,23.9,23.9,23.9,0,0.0,False
@@ -2923,7 +2927,7 @@
 21090,Juan C. Bonilla,Puebla,premium,1,27.95,27.95,27.95,0,,False
 21090,Juan C. Bonilla,Puebla,regular,1,23.7,23.7,23.7,0,0.0,False
 21094,Libres,Puebla,diesel,5,26.99,26.98,27.0,0,0.0,False
-21094,Libres,Puebla,premium,6,27.99,27.75,29.19,0,,False
+21094,Libres,Puebla,premium,6,27.99,27.75,28.19,0,,False
 21094,Libres,Puebla,regular,6,23.69,23.68,23.99,0,0.0,False
 21096,Mazapiltepec de Juárez,Puebla,diesel,1,26.99,26.99,26.99,0,0.0,False
 21096,Mazapiltepec de Juárez,Puebla,premium,1,27.59,27.59,27.59,0,,False
@@ -2953,7 +2957,7 @@
 21111,Pantepec,Puebla,regular,1,24.0,24.0,24.0,0,0.0,False
 21114,Puebla,Puebla,diesel,119,26.99,24.62,27.0,0,0.0,True
 21114,Puebla,Puebla,premium,188,27.99,23.4,29.29,0,,True
-21114,Puebla,Puebla,regular,189,23.7,22.79,24.0,0,0.0,True
+21114,Puebla,Puebla,regular,189,23.7,22.79,24.59,6,3.17,True
 21115,Quecholac,Puebla,diesel,7,27.0,26.93,27.0,0,0.0,False
 21115,Quecholac,Puebla,premium,7,28.5,27.49,28.88,0,,False
 21115,Quecholac,Puebla,regular,7,23.89,23.55,23.99,0,0.0,False
@@ -2968,7 +2972,7 @@
 21118,Los Reyes de Juárez,Puebla,regular,1,23.95,23.95,23.95,0,0.0,False
 21119,San Andrés Cholula,Puebla,diesel,19,26.99,26.29,27.0,0,0.0,True
 21119,San Andrés Cholula,Puebla,premium,23,27.99,27.45,29.29,0,,True
-21119,San Andrés Cholula,Puebla,regular,23,23.89,22.59,23.99,0,0.0,True
+21119,San Andrés Cholula,Puebla,regular,23,23.89,22.59,24.59,3,13.04,True
 21124,San Gabriel Chilac,Puebla,diesel,1,26.99,26.99,26.99,0,0.0,False
 21124,San Gabriel Chilac,Puebla,premium,1,25.8,25.8,25.8,0,,False
 21124,San Gabriel Chilac,Puebla,regular,1,23.99,23.99,23.99,0,0.0,False
@@ -2980,10 +2984,10 @@
 21128,San José Chiapa,Puebla,regular,3,22.99,22.99,23.99,0,0.0,False
 21132,San Martín Texmelucan,Puebla,diesel,21,26.99,26.55,27.0,0,0.0,True
 21132,San Martín Texmelucan,Puebla,premium,24,27.99,25.39,29.29,0,,True
-21132,San Martín Texmelucan,Puebla,regular,25,23.95,22.85,23.99,0,0.0,True
+21132,San Martín Texmelucan,Puebla,regular,25,23.95,22.85,24.59,1,4.0,True
 21134,San Matías Tlalancaleca,Puebla,diesel,4,26.99,26.99,26.99,0,0.0,False
 21134,San Matías Tlalancaleca,Puebla,premium,4,28.64,27.89,29.29,0,,False
-21134,San Matías Tlalancaleca,Puebla,regular,4,23.99,23.89,23.99,0,0.0,False
+21134,San Matías Tlalancaleca,Puebla,regular,4,24.19,23.89,24.39,2,50.0,False
 21136,San Miguel Xoxtla,Puebla,diesel,1,26.99,26.99,26.99,0,0.0,False
 21136,San Miguel Xoxtla,Puebla,premium,1,28.95,28.95,28.95,0,,False
 21136,San Miguel Xoxtla,Puebla,regular,1,23.99,23.99,23.99,0,0.0,False
@@ -3050,7 +3054,7 @@
 21173,Teteles de Ávila Castillo,Puebla,diesel,2,27.05,27.0,27.1,1,50.0,False
 21173,Teteles de Ávila Castillo,Puebla,premium,2,28.05,28.0,28.1,0,,False
 21173,Teteles de Ávila Castillo,Puebla,regular,2,23.85,23.8,23.9,0,0.0,False
-21174,Teziutlán,Puebla,diesel,11,27.0,26.97,27.0,0,0.0,True
+21174,Teziutlán,Puebla,diesel,11,26.99,26.97,27.0,0,0.0,True
 21174,Teziutlán,Puebla,premium,13,28.3,27.25,28.95,0,,True
 21174,Teziutlán,Puebla,regular,13,23.94,23.35,23.99,0,0.0,True
 21176,Tilapa,Puebla,diesel,1,27.0,27.0,27.0,0,0.0,False
@@ -3086,7 +3090,7 @@
 21199,Xiutetelco,Puebla,premium,2,28.13,27.9,28.35,0,,False
 21199,Xiutetelco,Puebla,regular,2,23.55,23.1,23.99,0,0.0,False
 21203,Xochitlán Todos Santos,Puebla,diesel,1,27.0,27.0,27.0,0,0.0,False
-21203,Xochitlán Todos Santos,Puebla,premium,1,28.8,28.8,28.8,0,,False
+21203,Xochitlán Todos Santos,Puebla,premium,1,28.5,28.5,28.5,0,,False
 21203,Xochitlán Todos Santos,Puebla,regular,1,23.55,23.55,23.55,0,0.0,False
 21205,Yehualtepec,Puebla,diesel,1,27.15,27.15,27.15,1,100.0,False
 21205,Yehualtepec,Puebla,premium,1,28.4,28.4,28.4,0,,False
@@ -3122,7 +3126,7 @@
 22005,Colón,Querétaro,premium,9,28.59,26.99,29.9,0,,False
 22005,Colón,Querétaro,regular,9,23.98,22.39,24.69,1,11.11,False
 22006,Corregidora,Querétaro,diesel,32,26.99,26.62,27.19,1,3.13,True
-22006,Corregidora,Querétaro,premium,40,28.64,27.49,29.99,0,,True
+22006,Corregidora,Querétaro,premium,40,28.54,27.49,29.99,0,,True
 22006,Corregidora,Querétaro,regular,40,23.79,22.68,24.99,6,15.0,True
 22007,Ezequiel Montes,Querétaro,diesel,9,27.0,26.49,27.0,0,0.0,False
 22007,Ezequiel Montes,Querétaro,premium,9,27.99,27.29,28.59,0,,False
@@ -3141,12 +3145,12 @@
 22011,El Marqués,Querétaro,regular,47,23.99,21.98,24.49,13,27.66,True
 22012,Pedro Escobedo,Querétaro,diesel,10,26.99,26.39,27.0,0,0.0,True
 22012,Pedro Escobedo,Querétaro,premium,10,28.44,26.99,29.99,0,,True
-22012,Pedro Escobedo,Querétaro,regular,10,23.93,22.39,23.99,0,0.0,True
+22012,Pedro Escobedo,Querétaro,regular,10,23.93,22.39,24.49,1,10.0,True
 22013,Peñamiller,Querétaro,diesel,1,27.0,27.0,27.0,0,0.0,False
 22013,Peñamiller,Querétaro,regular,1,24.0,24.0,24.0,0,0.0,False
-22014,Querétaro,Querétaro,diesel,135,26.99,21.79,27.24,3,2.22,True
-22014,Querétaro,Querétaro,premium,177,28.76,21.27,29.99,0,,True
-22014,Querétaro,Querétaro,regular,177,23.99,20.27,24.99,33,18.64,True
+22014,Querétaro,Querétaro,diesel,135,26.99,21.79,27.24,2,1.48,True
+22014,Querétaro,Querétaro,premium,177,28.69,21.27,29.99,0,,True
+22014,Querétaro,Querétaro,regular,177,23.99,20.27,24.99,34,19.21,True
 22015,San Joaquín,Querétaro,diesel,1,27.0,27.0,27.0,0,0.0,False
 22015,San Joaquín,Querétaro,premium,1,28.99,28.99,28.99,0,,False
 22015,San Joaquín,Querétaro,regular,1,24.0,24.0,24.0,0,0.0,False
@@ -3175,7 +3179,7 @@
 23005,Benito Juárez,Quintana Roo,premium,103,29.38,27.99,29.39,0,,True
 23005,Benito Juárez,Quintana Roo,regular,107,25.39,23.99,25.59,106,99.07,True
 23006,José María Morelos,Quintana Roo,diesel,5,27.94,27.93,27.99,5,100.0,False
-23006,José María Morelos,Quintana Roo,premium,5,28.84,28.78,29.37,0,,False
+23006,José María Morelos,Quintana Roo,premium,5,28.84,24.94,29.37,0,,False
 23006,José María Morelos,Quintana Roo,regular,5,24.94,24.88,24.94,5,100.0,False
 23007,Lázaro Cárdenas,Quintana Roo,diesel,5,28.69,28.27,29.75,5,100.0,False
 23007,Lázaro Cárdenas,Quintana Roo,premium,3,29.14,29.14,29.24,0,,False
@@ -3188,7 +3192,7 @@
 23009,Tulum,Quintana Roo,regular,26,25.38,24.4,25.59,26,100.0,True
 23010,Bacalar,Quintana Roo,diesel,6,27.99,27.99,28.43,6,100.0,False
 23010,Bacalar,Quintana Roo,premium,6,28.49,28.46,28.64,0,,False
-23010,Bacalar,Quintana Roo,regular,6,23.99,23.99,24.14,2,33.33,False
+23010,Bacalar,Quintana Roo,regular,6,24.04,23.99,24.14,3,50.0,False
 23011,Puerto Morelos,Quintana Roo,diesel,7,28.27,28.18,28.29,7,100.0,False
 23011,Puerto Morelos,Quintana Roo,premium,6,29.33,29.28,29.38,0,,False
 23011,Puerto Morelos,Quintana Roo,regular,7,25.14,24.94,25.39,7,100.0,False
@@ -3216,7 +3220,7 @@
 24009,Cerro de San Pedro,San Luis Potosí,diesel,1,27.0,27.0,27.0,0,0.0,False
 24009,Cerro de San Pedro,San Luis Potosí,regular,1,24.0,24.0,24.0,0,0.0,False
 24010,Ciudad del Maíz,San Luis Potosí,diesel,3,27.0,25.39,27.0,0,0.0,False
-24010,Ciudad del Maíz,San Luis Potosí,premium,4,28.49,26.9,29.3,0,,False
+24010,Ciudad del Maíz,San Luis Potosí,premium,4,28.52,26.9,29.3,0,,False
 24010,Ciudad del Maíz,San Luis Potosí,regular,4,24.0,20.99,24.0,0,0.0,False
 24011,Ciudad Fernández,San Luis Potosí,diesel,9,27.0,27.0,27.39,1,11.11,False
 24011,Ciudad Fernández,San Luis Potosí,premium,8,28.49,28.09,29.0,0,,False
@@ -3231,7 +3235,7 @@
 24015,Charcas,San Luis Potosí,premium,1,28.62,28.62,28.62,0,,False
 24015,Charcas,San Luis Potosí,regular,2,24.0,24.0,24.0,0,0.0,False
 24016,Ebano,San Luis Potosí,diesel,4,27.0,26.99,27.0,0,0.0,False
-24016,Ebano,San Luis Potosí,premium,3,27.95,27.95,27.99,0,,False
+24016,Ebano,San Luis Potosí,premium,4,27.95,25.35,27.99,0,,False
 24016,Ebano,San Luis Potosí,regular,4,23.99,23.95,24.0,0,0.0,False
 24017,Guadalcázar,San Luis Potosí,diesel,5,27.0,26.99,27.29,1,20.0,False
 24017,Guadalcázar,San Luis Potosí,premium,4,28.93,28.5,29.49,0,,False
@@ -3248,7 +3252,7 @@
 24022,Moctezuma,San Luis Potosí,premium,2,28.65,28.65,28.65,0,,False
 24022,Moctezuma,San Luis Potosí,regular,2,23.99,23.99,23.99,0,0.0,False
 24023,Rayón,San Luis Potosí,diesel,4,27.0,27.0,27.0,0,0.0,False
-24023,Rayón,San Luis Potosí,premium,4,28.48,28.47,29.19,0,,False
+24023,Rayón,San Luis Potosí,premium,4,28.49,28.47,29.19,0,,False
 24023,Rayón,San Luis Potosí,regular,4,23.99,23.99,24.0,0,0.0,False
 24024,Rioverde,San Luis Potosí,diesel,12,27.0,27.0,27.0,0,0.0,True
 24024,Rioverde,San Luis Potosí,premium,14,28.36,27.0,29.29,0,,True
@@ -3294,7 +3298,7 @@
 24044,Vanegas,San Luis Potosí,diesel,1,27.0,27.0,27.0,0,0.0,False
 24044,Vanegas,San Luis Potosí,regular,1,24.0,24.0,24.0,0,0.0,False
 24045,Venado,San Luis Potosí,diesel,2,27.0,27.0,27.0,0,0.0,False
-24045,Venado,San Luis Potosí,premium,2,28.64,28.64,28.64,0,,False
+24045,Venado,San Luis Potosí,premium,2,28.67,28.67,28.67,0,,False
 24045,Venado,San Luis Potosí,regular,2,24.0,24.0,24.0,0,0.0,False
 24046,Villa de Arriaga,San Luis Potosí,diesel,3,27.24,27.24,27.24,3,100.0,False
 24046,Villa de Arriaga,San Luis Potosí,premium,3,29.59,28.69,29.79,0,,False
@@ -3308,7 +3312,7 @@
 24049,Villa de Ramos,San Luis Potosí,premium,1,28.2,28.2,28.2,0,,False
 24049,Villa de Ramos,San Luis Potosí,regular,4,23.92,23.85,23.99,0,0.0,False
 24050,Villa de Reyes,San Luis Potosí,diesel,6,27.0,27.0,27.24,2,33.33,False
-24050,Villa de Reyes,San Luis Potosí,premium,6,27.77,27.55,28.59,0,,False
+24050,Villa de Reyes,San Luis Potosí,premium,6,27.77,27.55,28.62,0,,False
 24050,Villa de Reyes,San Luis Potosí,regular,6,23.99,23.99,24.0,0,0.0,False
 24051,Villa Hidalgo,San Luis Potosí,diesel,3,27.0,27.0,27.39,1,33.33,False
 24051,Villa Hidalgo,San Luis Potosí,premium,2,28.76,28.69,28.83,0,,False
@@ -3337,10 +3341,10 @@
 24059,Villa de Pozos,San Luis Potosí,diesel,11,27.0,27.0,27.24,5,45.45,True
 24059,Villa de Pozos,San Luis Potosí,premium,12,28.29,27.89,28.99,0,,True
 24059,Villa de Pozos,San Luis Potosí,regular,12,23.99,23.49,24.0,0,0.0,True
-25001,Ahome,Sinaloa,diesel,80,26.99,26.49,27.39,16,20.0,True
+25001,Ahome,Sinaloa,diesel,80,26.99,26.49,27.39,2,2.5,True
 25001,Ahome,Sinaloa,premium,86,29.49,26.99,30.24,0,,True
-25001,Ahome,Sinaloa,regular,95,23.99,23.7,24.3,22,23.16,True
-25002,Angostura,Sinaloa,diesel,12,27.0,26.99,28.26,1,8.33,True
+25001,Ahome,Sinaloa,regular,95,23.99,23.7,24.25,26,27.37,True
+25002,Angostura,Sinaloa,diesel,12,26.99,26.99,27.0,0,0.0,True
 25002,Angostura,Sinaloa,premium,10,29.39,28.89,29.79,0,,True
 25002,Angostura,Sinaloa,regular,12,23.99,23.98,24.0,0,0.0,True
 25003,Badiraguato,Sinaloa,diesel,4,27.0,27.0,27.99,1,25.0,False
@@ -3350,7 +3354,7 @@
 25004,Concordia,Sinaloa,premium,4,29.94,29.59,29.98,0,,False
 25004,Concordia,Sinaloa,regular,4,23.99,23.99,23.99,0,0.0,False
 25005,Cosalá,Sinaloa,diesel,2,27.79,27.79,27.79,2,100.0,False
-25006,Culiacán,Sinaloa,diesel,136,26.99,24.15,27.99,10,7.35,True
+25006,Culiacán,Sinaloa,diesel,136,26.99,24.15,27.99,9,6.62,True
 25006,Culiacán,Sinaloa,premium,202,29.39,23.99,30.5,0,,True
 25006,Culiacán,Sinaloa,regular,204,23.99,22.59,24.5,38,18.63,True
 25007,Choix,Sinaloa,diesel,2,28.0,28.0,28.0,2,100.0,False
@@ -3362,15 +3366,15 @@
 25009,Escuinapa,Sinaloa,diesel,8,27.0,26.99,27.5,1,12.5,False
 25009,Escuinapa,Sinaloa,premium,8,28.99,28.99,29.69,0,,False
 25009,Escuinapa,Sinaloa,regular,8,23.99,23.99,24.99,1,12.5,False
-25010,El Fuerte,Sinaloa,diesel,12,27.0,26.99,27.49,3,25.0,True
+25010,El Fuerte,Sinaloa,diesel,12,27.0,26.99,27.49,2,16.67,True
 25010,El Fuerte,Sinaloa,premium,11,28.95,28.9,29.75,0,,True
-25010,El Fuerte,Sinaloa,regular,14,23.99,23.99,24.3,2,14.29,True
+25010,El Fuerte,Sinaloa,regular,14,23.99,23.99,24.25,2,14.29,True
 25011,Guasave,Sinaloa,diesel,55,26.99,26.89,27.95,1,1.82,True
 25011,Guasave,Sinaloa,premium,51,29.29,28.29,29.86,0,,True
 25011,Guasave,Sinaloa,regular,57,23.99,23.39,24.0,0,0.0,True
 25012,Mazatlán,Sinaloa,diesel,46,27.0,26.49,27.0,0,0.0,True
 25012,Mazatlán,Sinaloa,premium,66,29.59,26.98,29.94,0,,True
-25012,Mazatlán,Sinaloa,regular,68,23.99,22.89,24.0,0,0.0,True
+25012,Mazatlán,Sinaloa,regular,68,23.99,22.89,24.89,2,2.94,True
 25013,Mocorito,Sinaloa,diesel,9,27.0,26.99,27.0,0,0.0,False
 25013,Mocorito,Sinaloa,premium,9,29.45,28.84,31.71,0,,False
 25013,Mocorito,Sinaloa,regular,9,23.99,23.99,26.27,1,11.11,False
@@ -3386,14 +3390,14 @@
 25017,Sinaloa,Sinaloa,diesel,8,27.0,26.99,27.0,0,0.0,False
 25017,Sinaloa,Sinaloa,premium,6,28.59,28.49,29.8,0,,False
 25017,Sinaloa,Sinaloa,regular,8,23.99,23.99,24.0,0,0.0,False
-25018,Navolato,Sinaloa,diesel,22,27.0,26.9,27.79,1,4.55,True
+25018,Navolato,Sinaloa,diesel,21,27.0,26.9,27.79,1,4.76,True
 25018,Navolato,Sinaloa,premium,21,29.49,24.19,30.5,0,,True
-25018,Navolato,Sinaloa,regular,23,23.99,23.8,27.5,7,30.43,True
+25018,Navolato,Sinaloa,regular,22,23.99,23.45,27.5,7,31.82,True
 25019,Eldorado,Sinaloa,diesel,6,27.49,27.0,27.5,5,83.33,False
 25019,Eldorado,Sinaloa,premium,6,29.45,27.99,30.5,0,,False
 25019,Eldorado,Sinaloa,regular,6,23.9,23.87,24.5,1,16.67,False
 25020,Juan José Ríos,Sinaloa,diesel,4,26.99,26.99,27.43,1,25.0,False
-25020,Juan José Ríos,Sinaloa,premium,4,29.49,29.49,29.49,0,,False
+25020,Juan José Ríos,Sinaloa,premium,4,29.49,29.49,29.69,0,,False
 25020,Juan José Ríos,Sinaloa,regular,5,23.99,23.99,24.25,2,40.0,False
 26001,Aconchi,Sonora,diesel,2,27.9,27.9,27.9,2,100.0,False
 26001,Aconchi,Sonora,premium,2,29.5,29.5,29.5,0,,False
@@ -3426,7 +3430,7 @@
 26017,Caborca,Sonora,premium,20,27.55,24.77,28.49,0,,True
 26017,Caborca,Sonora,regular,21,22.75,21.53,23.69,0,0.0,True
 26018,Cajeme,Sonora,diesel,58,27.0,26.89,27.5,3,5.17,True
-26018,Cajeme,Sonora,premium,74,29.29,28.49,29.99,0,,True
+26018,Cajeme,Sonora,premium,74,29.34,28.49,29.99,0,,True
 26018,Cajeme,Sonora,regular,79,23.99,23.2,23.99,0,0.0,True
 26019,Cananea,Sonora,diesel,5,26.99,26.96,27.65,2,40.0,False
 26019,Cananea,Sonora,premium,7,27.99,24.0,28.49,0,,False
@@ -3452,9 +3456,9 @@
 26029,Guaymas,Sonora,diesel,22,28.69,26.99,30.99,15,68.18,True
 26029,Guaymas,Sonora,premium,28,29.99,29.6,29.99,0,,True
 26029,Guaymas,Sonora,regular,31,24.69,23.99,24.99,25,80.65,True
-26030,Hermosillo,Sonora,diesel,80,27.0,26.5,28.69,14,17.5,True
+26030,Hermosillo,Sonora,diesel,80,27.0,26.5,28.69,18,22.5,True
 26030,Hermosillo,Sonora,premium,160,29.69,27.97,29.99,0,,True
-26030,Hermosillo,Sonora,regular,161,23.99,22.99,24.99,18,11.18,True
+26030,Hermosillo,Sonora,regular,161,23.99,22.95,24.99,34,21.12,True
 26032,Huásabas,Sonora,diesel,1,28.76,28.76,28.76,1,100.0,False
 26032,Huásabas,Sonora,premium,1,23.37,23.37,23.37,0,,False
 26032,Huásabas,Sonora,regular,1,24.5,24.5,24.5,1,100.0,False
@@ -3534,8 +3538,8 @@
 27003,Centla,Tabasco,premium,7,28.59,27.99,28.59,0,,False
 27003,Centla,Tabasco,regular,7,23.99,23.95,23.99,0,0.0,False
 27004,Centro,Tabasco,diesel,68,27.0,26.89,27.0,0,0.0,True
-27004,Centro,Tabasco,premium,96,28.49,26.89,29.99,0,,True
-27004,Centro,Tabasco,regular,97,23.99,22.49,23.99,0,0.0,True
+27004,Centro,Tabasco,premium,96,28.49,26.99,29.99,0,,True
+27004,Centro,Tabasco,regular,97,23.99,22.59,23.99,0,0.0,True
 27005,Comalcalco,Tabasco,diesel,15,27.0,23.75,27.0,0,0.0,True
 27005,Comalcalco,Tabasco,premium,19,27.59,24.15,28.79,0,,True
 27005,Comalcalco,Tabasco,regular,20,23.49,21.59,23.99,0,0.0,True
@@ -3665,14 +3669,14 @@
 28037,Soto la Marina,Tamaulipas,premium,4,28.8,28.6,28.99,0,,False
 28037,Soto la Marina,Tamaulipas,regular,5,23.99,22.99,23.99,0,0.0,False
 28038,Tampico,Tamaulipas,diesel,16,27.0,26.95,27.0,0,0.0,True
-28038,Tampico,Tamaulipas,premium,43,27.59,26.84,29.7,0,,True
-28038,Tampico,Tamaulipas,regular,45,23.71,23.25,23.99,0,0.0,True
+28038,Tampico,Tamaulipas,premium,43,27.59,26.75,29.7,0,,True
+28038,Tampico,Tamaulipas,regular,45,23.71,23.19,23.99,0,0.0,True
 28039,Tula,Tamaulipas,diesel,2,27.19,27.19,27.19,2,100.0,False
 28039,Tula,Tamaulipas,premium,2,29.29,29.29,29.29,0,,False
 28039,Tula,Tamaulipas,regular,2,24.0,24.0,24.0,0,0.0,False
-28040,Valle Hermoso,Tamaulipas,diesel,16,26.29,25.99,26.99,0,0.0,True
+28040,Valle Hermoso,Tamaulipas,diesel,16,26.09,25.99,26.99,0,0.0,True
 28040,Valle Hermoso,Tamaulipas,premium,12,24.59,20.99,25.39,0,,True
-28040,Valle Hermoso,Tamaulipas,regular,16,20.69,19.49,20.99,0,0.0,True
+28040,Valle Hermoso,Tamaulipas,regular,16,20.69,19.99,20.99,0,0.0,True
 28041,Victoria,Tamaulipas,diesel,22,27.0,26.56,27.0,0,0.0,True
 28041,Victoria,Tamaulipas,premium,65,28.49,24.8,28.99,0,,True
 28041,Victoria,Tamaulipas,regular,66,23.99,23.19,23.99,0,0.0,True
@@ -3740,13 +3744,13 @@
 29027,Tenancingo,Tlaxcala,diesel,1,26.9,26.9,26.9,0,0.0,False
 29027,Tenancingo,Tlaxcala,premium,1,27.89,27.89,27.89,0,,False
 29027,Tenancingo,Tlaxcala,regular,1,23.6,23.6,23.6,0,0.0,False
-29029,Tepeyanco,Tlaxcala,diesel,2,26.76,26.55,26.97,0,0.0,False
+29029,Tepeyanco,Tlaxcala,diesel,2,26.27,26.0,26.55,0,0.0,False
 29029,Tepeyanco,Tlaxcala,premium,2,27.7,27.6,27.8,0,,False
 29029,Tepeyanco,Tlaxcala,regular,2,22.93,22.89,22.97,0,0.0,False
 29030,Terrenate,Tlaxcala,diesel,1,25.8,25.8,25.8,0,0.0,False
 29030,Terrenate,Tlaxcala,premium,1,24.99,24.99,24.99,0,,False
 29030,Terrenate,Tlaxcala,regular,1,23.67,23.67,23.67,0,0.0,False
-29031,Tetla de la Solidaridad,Tlaxcala,diesel,7,26.79,25.6,27.79,1,14.29,False
+29031,Tetla de la Solidaridad,Tlaxcala,diesel,7,26.79,25.6,26.99,0,0.0,False
 29031,Tetla de la Solidaridad,Tlaxcala,premium,6,27.29,27.09,27.5,0,,False
 29031,Tetla de la Solidaridad,Tlaxcala,regular,7,22.9,22.79,23.6,0,0.0,False
 29032,Tetlatlahuca,Tlaxcala,diesel,2,27.14,26.99,27.3,1,50.0,False
@@ -3757,16 +3761,16 @@
 29033,Tlaxcala,Tlaxcala,regular,9,23.99,23.8,23.99,0,0.0,False
 29034,Tlaxco,Tlaxcala,diesel,5,26.8,26.75,27.0,0,0.0,False
 29034,Tlaxco,Tlaxcala,premium,4,27.63,27.25,28.77,0,,False
-29034,Tlaxco,Tlaxcala,regular,4,23.79,23.1,23.99,0,0.0,False
+29034,Tlaxco,Tlaxcala,regular,4,23.81,23.1,23.99,0,0.0,False
 29036,Totolac,Tlaxcala,diesel,2,24.25,21.5,27.0,0,0.0,False
 29036,Totolac,Tlaxcala,premium,1,27.99,27.99,27.99,0,,False
 29036,Totolac,Tlaxcala,regular,2,23.92,23.85,23.99,0,0.0,False
 29037,Ziltlaltépec de Trinidad Sánchez Santos,Tlaxcala,diesel,1,27.0,27.0,27.0,0,0.0,False
 29037,Ziltlaltépec de Trinidad Sánchez Santos,Tlaxcala,premium,1,27.9,27.9,27.9,0,,False
 29037,Ziltlaltépec de Trinidad Sánchez Santos,Tlaxcala,regular,1,23.92,23.92,23.92,0,0.0,False
-29038,Tzompantepec,Tlaxcala,diesel,2,26.84,26.7,26.97,0,0.0,False
-29038,Tzompantepec,Tlaxcala,premium,2,27.59,27.24,27.95,0,,False
-29038,Tzompantepec,Tlaxcala,regular,2,23.39,23.09,23.7,0,0.0,False
+29038,Tzompantepec,Tlaxcala,diesel,2,26.88,26.8,26.97,0,0.0,False
+29038,Tzompantepec,Tlaxcala,premium,2,27.64,27.34,27.95,0,,False
+29038,Tzompantepec,Tlaxcala,regular,2,23.45,23.19,23.7,0,0.0,False
 29039,Xaloztoc,Tlaxcala,diesel,4,26.78,26.58,26.99,0,0.0,False
 29039,Xaloztoc,Tlaxcala,premium,4,27.59,27.09,27.99,0,,False
 29039,Xaloztoc,Tlaxcala,regular,4,23.3,22.9,23.99,0,0.0,False
@@ -3853,8 +3857,8 @@
 30030,Camerino Z. Mendoza,Veracruz de Ignacio de la Llave,premium,3,28.29,28.29,28.49,0,,False
 30030,Camerino Z. Mendoza,Veracruz de Ignacio de la Llave,regular,3,23.99,23.99,23.99,0,0.0,False
 30032,Catemaco,Veracruz de Ignacio de la Llave,diesel,3,27.0,26.94,27.0,0,0.0,False
-30032,Catemaco,Veracruz de Ignacio de la Llave,premium,3,28.04,26.2,28.88,0,,False
-30032,Catemaco,Veracruz de Ignacio de la Llave,regular,3,23.14,22.99,24.0,0,0.0,False
+30032,Catemaco,Veracruz de Ignacio de la Llave,premium,3,28.04,26.3,28.88,0,,False
+30032,Catemaco,Veracruz de Ignacio de la Llave,regular,3,23.24,22.99,24.0,0,0.0,False
 30033,Cazones de Herrera,Veracruz de Ignacio de la Llave,diesel,2,26.99,26.99,27.0,0,0.0,False
 30033,Cazones de Herrera,Veracruz de Ignacio de la Llave,premium,1,28.8,28.8,28.8,0,,False
 30033,Cazones de Herrera,Veracruz de Ignacio de la Llave,regular,2,23.98,23.97,23.99,0,0.0,False
@@ -3877,7 +3881,7 @@
 30044,Córdoba,Veracruz de Ignacio de la Llave,premium,28,27.79,23.5,28.99,0,,True
 30044,Córdoba,Veracruz de Ignacio de la Llave,regular,29,23.99,22.59,23.99,0,0.0,True
 30045,Cosamaloapan de Carpio,Veracruz de Ignacio de la Llave,diesel,7,27.0,27.0,27.0,0,0.0,False
-30045,Cosamaloapan de Carpio,Veracruz de Ignacio de la Llave,premium,8,28.41,27.85,29.84,0,,False
+30045,Cosamaloapan de Carpio,Veracruz de Ignacio de la Llave,premium,8,28.41,27.82,29.84,0,,False
 30045,Cosamaloapan de Carpio,Veracruz de Ignacio de la Llave,regular,8,23.99,23.99,23.99,0,0.0,False
 30046,Cosautlán de Carvajal,Veracruz de Ignacio de la Llave,diesel,1,27.0,27.0,27.0,0,0.0,False
 30046,Cosautlán de Carvajal,Veracruz de Ignacio de la Llave,regular,1,23.99,23.99,23.99,0,0.0,False
@@ -4001,7 +4005,7 @@
 30105,Medellín de Bravo,Veracruz de Ignacio de la Llave,regular,23,23.85,22.88,23.99,0,0.0,True
 30108,Minatitlán,Veracruz de Ignacio de la Llave,diesel,17,27.0,26.92,27.49,3,17.65,True
 30108,Minatitlán,Veracruz de Ignacio de la Llave,premium,22,27.99,23.97,28.99,0,,True
-30108,Minatitlán,Veracruz de Ignacio de la Llave,regular,22,23.69,22.95,23.99,0,0.0,True
+30108,Minatitlán,Veracruz de Ignacio de la Llave,regular,22,23.7,22.95,23.99,0,0.0,True
 30109,Misantla,Veracruz de Ignacio de la Llave,diesel,5,27.0,26.99,27.0,0,0.0,False
 30109,Misantla,Veracruz de Ignacio de la Llave,premium,5,29.0,28.2,29.4,0,,False
 30109,Misantla,Veracruz de Ignacio de la Llave,regular,5,23.99,23.8,24.0,0,0.0,False
@@ -4159,7 +4163,7 @@
 30192,Vega de Alatorre,Veracruz de Ignacio de la Llave,regular,2,23.98,23.98,23.98,0,0.0,False
 30193,Veracruz,Veracruz de Ignacio de la Llave,diesel,65,26.99,24.79,27.49,6,9.23,True
 30193,Veracruz,Veracruz de Ignacio de la Llave,premium,89,27.49,24.59,28.99,0,,True
-30193,Veracruz,Veracruz de Ignacio de la Llave,regular,89,23.49,22.49,23.99,0,0.0,True
+30193,Veracruz,Veracruz de Ignacio de la Llave,regular,89,23.49,22.49,24.39,1,1.12,True
 30196,Yanga,Veracruz de Ignacio de la Llave,diesel,3,27.0,27.0,27.19,1,33.33,False
 30196,Yanga,Veracruz de Ignacio de la Llave,premium,3,27.99,27.99,29.08,0,,False
 30196,Yanga,Veracruz de Ignacio de la Llave,regular,3,23.99,23.99,23.99,0,0.0,False
@@ -4261,7 +4265,7 @@
 31048,Maxcanú,Yucatán,regular,2,24.49,24.49,24.49,2,100.0,False
 31050,Mérida,Yucatán,diesel,110,27.0,26.89,27.0,0,0.0,True
 31050,Mérida,Yucatán,premium,171,28.37,26.74,29.29,0,,True
-31050,Mérida,Yucatán,regular,171,24.39,22.99,24.44,125,73.1,True
+31050,Mérida,Yucatán,regular,171,24.39,22.99,24.44,124,72.51,True
 31052,Motul,Yucatán,diesel,4,27.49,27.49,27.49,4,100.0,False
 31052,Motul,Yucatán,premium,6,28.27,27.99,28.54,0,,False
 31052,Motul,Yucatán,regular,6,24.34,23.94,24.69,3,50.0,False
@@ -4300,8 +4304,8 @@
 31076,Tecoh,Yucatán,regular,1,23.98,23.98,23.98,0,0.0,False
 31078,Tekantó,Yucatán,regular,1,23.49,23.49,23.49,0,0.0,False
 31079,Tekax,Yucatán,diesel,5,26.99,26.89,27.99,2,40.0,False
-31079,Tekax,Yucatán,premium,6,27.49,26.49,27.99,0,,False
-31079,Tekax,Yucatán,regular,6,23.49,22.49,23.49,0,0.0,False
+31079,Tekax,Yucatán,premium,6,27.73,26.99,27.99,0,,False
+31079,Tekax,Yucatán,regular,6,23.49,22.99,23.49,0,0.0,False
 31082,Telchac Pueblo,Yucatán,diesel,2,27.2,27.0,27.39,1,50.0,False
 31082,Telchac Pueblo,Yucatán,premium,2,28.04,27.99,28.09,0,,False
 31082,Telchac Pueblo,Yucatán,regular,2,24.2,24.19,24.2,2,100.0,False
@@ -4311,7 +4315,7 @@
 31084,Temax,Yucatán,diesel,2,27.0,27.0,27.0,0,0.0,False
 31084,Temax,Yucatán,premium,2,27.44,27.29,27.59,0,,False
 31084,Temax,Yucatán,regular,2,23.94,23.89,23.99,0,0.0,False
-31085,Temozón,Yucatán,diesel,1,27.5,27.5,27.5,1,100.0,False
+31085,Temozón,Yucatán,diesel,1,27.7,27.7,27.7,1,100.0,False
 31085,Temozón,Yucatán,premium,2,28.34,28.29,28.39,0,,False
 31085,Temozón,Yucatán,regular,2,24.2,24.15,24.25,2,100.0,False
 31089,Ticul,Yucatán,diesel,5,27.7,26.98,27.7,3,60.0,False
@@ -4368,7 +4372,7 @@
 32013,General Enrique Estrada,Zacatecas,diesel,3,27.0,27.0,27.0,0,0.0,False
 32013,General Enrique Estrada,Zacatecas,premium,2,28.72,28.65,28.79,0,,False
 32013,General Enrique Estrada,Zacatecas,regular,3,23.98,23.98,24.0,0,0.0,False
-32014,General Francisco R. Murguía,Zacatecas,diesel,3,27.0,26.99,28.96,1,33.33,False
+32014,General Francisco R. Murguía,Zacatecas,diesel,3,27.0,26.99,27.49,1,33.33,False
 32014,General Francisco R. Murguía,Zacatecas,premium,1,28.85,28.85,28.85,0,,False
 32014,General Francisco R. Murguía,Zacatecas,regular,3,23.99,23.99,25.0,1,33.33,False
 32016,General Pánfilo Natera,Zacatecas,diesel,2,26.99,26.99,27.0,0,0.0,False
@@ -4376,7 +4380,7 @@
 32016,General Pánfilo Natera,Zacatecas,regular,2,23.97,23.95,23.99,0,0.0,False
 32017,Guadalupe,Zacatecas,diesel,25,27.0,26.89,27.5,1,4.0,True
 32017,Guadalupe,Zacatecas,premium,24,28.99,27.39,29.39,0,,True
-32017,Guadalupe,Zacatecas,regular,28,23.99,20.28,23.99,0,0.0,True
+32017,Guadalupe,Zacatecas,regular,28,23.99,20.28,24.49,1,3.57,True
 32019,Jalpa,Zacatecas,diesel,3,26.99,26.95,27.15,1,33.33,False
 32019,Jalpa,Zacatecas,premium,4,28.79,28.7,29.5,0,,False
 32019,Jalpa,Zacatecas,regular,4,23.98,23.5,23.99,0,0.0,False
@@ -4461,7 +4465,7 @@
 32055,Villanueva,Zacatecas,regular,5,23.99,23.91,29.39,1,20.0,False
 32056,Zacatecas,Zacatecas,diesel,17,27.0,26.99,27.19,1,5.88,True
 32056,Zacatecas,Zacatecas,premium,23,29.19,27.29,29.99,0,,True
-32056,Zacatecas,Zacatecas,regular,23,23.99,23.67,24.99,1,4.35,True
+32056,Zacatecas,Zacatecas,regular,23,23.99,23.67,24.99,2,8.7,True
 32057,Trancoso,Zacatecas,diesel,1,26.99,26.99,26.99,0,0.0,False
 32057,Trancoso,Zacatecas,premium,1,28.69,28.69,28.69,0,,False
 32057,Trancoso,Zacatecas,regular,1,23.99,23.99,23.99,0,0.0,False

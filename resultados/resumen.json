@@ -1,13 +1,13 @@
 {
-  "generado_utc": "2026-12-11T06:53:58Z",
-  "fecha": "2026-12-11",
-  "captura_utc": "2026-12-11T06:53:54Z",
-  "capturas": 7,
+  "generado_utc": "2026-12-12T06:52:21Z",
+  "fecha": "2026-12-12",
+  "captura_utc": "2026-12-12T06:52:16Z",
+  "capturas": 8,
   "primera_fecha": "2026-12-03",
   "fuente_geometria": "INEGI. Marco Geoestadístico, diciembre de 2025",
   "estaciones": {
-    "catalogo": 15053,
-    "ubicadas": 14959,
+    "catalogo": 15055,
+    "ubicadas": 14961,
     "ubicadas_por_cercania": 1,
     "rechazadas": {
       "coordenadas_vacias": 90,
@@ -15,25 +15,25 @@
     }
   },
   "validacion_precios": {
-    "fecha": "2026-12-11",
-    "leidas": 37382,
-    "validas": 37208,
-    "duplicados_identicos_descartados": 125,
+    "fecha": "2026-12-12",
+    "leidas": 37394,
+    "validas": 37214,
+    "duplicados_identicos_descartados": 128,
     "id_invalido": 0,
     "producto_desconocido": 0,
     "precio_no_numerico": 0,
-    "duplicado_en_conflicto": 24,
-    "fuera_de_rango": 14,
+    "duplicado_en_conflicto": 22,
+    "fuera_de_rango": 19,
     "estacion_sin_ubicacion": 11
   },
   "verificacion_pandas_sql": {
     "diesel": {
-      "pct_arriba_pandas": 12.1,
-      "pct_arriba_sql": 12.1,
+      "pct_arriba_pandas": 11.92,
+      "pct_arriba_sql": 11.92,
       "mediana_pandas": 27.0,
       "mediana_sql": 27.0,
-      "estaciones_pandas": 10454,
-      "estaciones_sql": 10454,
+      "estaciones_pandas": 10456,
+      "estaciones_sql": 10456,
       "coinciden": true
     },
     "premium": {
@@ -41,13 +41,13 @@
       "pct_arriba_sql": null,
       "mediana_pandas": 28.79,
       "mediana_sql": 28.79,
-      "estaciones_pandas": 12977,
-      "estaciones_sql": 12977,
+      "estaciones_pandas": 12981,
+      "estaciones_sql": 12981,
       "coinciden": true
     },
     "regular": {
-      "pct_arriba_pandas": 12.69,
-      "pct_arriba_sql": 12.69,
+      "pct_arriba_pandas": 13.09,
+      "pct_arriba_sql": 13.09,
       "mediana_pandas": 23.99,
       "mediana_sql": 23.99,
       "estaciones_pandas": 13777,
