@@ -1,13 +1,13 @@
 {
-  "generado_utc": "2026-12-16T21:58:44Z",
-  "fecha": "2026-12-16",
-  "captura_utc": "2026-12-16T06:51:21Z",
-  "capturas": 11,
+  "generado_utc": "2026-12-17T18:45:40Z",
+  "fecha": "2026-12-17",
+  "captura_utc": "2026-12-17T18:45:36Z",
+  "capturas": 12,
   "primera_fecha": "2026-12-03",
   "fuente_geometria": "INEGI. Marco Geoestadístico, diciembre de 2025",
   "estaciones": {
-    "catalogo": 15056,
-    "ubicadas": 14962,
+    "catalogo": 15057,
+    "ubicadas": 14963,
     "ubicadas_por_cercania": 1,
     "rechazadas": {
       "coordenadas_vacias": 90,
@@ -15,9 +15,9 @@
     }
   },
   "validacion_precios": {
-    "fecha": "2026-12-16",
-    "leidas": 37384,
-    "validas": 37210,
+    "fecha": "2026-12-17",
+    "leidas": 37391,
+    "validas": 37217,
     "duplicados_identicos_descartados": 125,
     "id_invalido": 0,
     "producto_desconocido": 0,
@@ -28,12 +28,12 @@
   },
   "verificacion_pandas_sql": {
     "diesel": {
-      "pct_arriba_pandas": 13.05,
-      "pct_arriba_sql": 13.05,
+      "pct_arriba_pandas": 12.88,
+      "pct_arriba_sql": 12.88,
       "mediana_pandas": 27.0,
       "mediana_sql": 27.0,
-      "estaciones_pandas": 10453,
-      "estaciones_sql": 10453,
+      "estaciones_pandas": 10456,
+      "estaciones_sql": 10456,
       "coinciden": true
     },
     "premium": {
@@ -41,17 +41,17 @@
       "pct_arriba_sql": null,
       "mediana_pandas": 28.84,
       "mediana_sql": 28.84,
-      "estaciones_pandas": 12981,
-      "estaciones_sql": 12981,
+      "estaciones_pandas": 12982,
+      "estaciones_sql": 12982,
       "coinciden": true
     },
     "regular": {
-      "pct_arriba_pandas": 13.86,
-      "pct_arriba_sql": 13.86,
+      "pct_arriba_pandas": 14.17,
+      "pct_arriba_sql": 14.17,
       "mediana_pandas": 23.99,
       "mediana_sql": 23.99,
-      "estaciones_pandas": 13776,
-      "estaciones_sql": 13776,
+      "estaciones_pandas": 13779,
+      "estaciones_sql": 13779,
       "coinciden": true
     }
   }
