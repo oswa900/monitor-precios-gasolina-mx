@@ -1,8 +1,8 @@
 {
-  "generado_utc": "2026-12-17T18:45:40Z",
-  "fecha": "2026-12-17",
-  "captura_utc": "2026-12-17T18:45:36Z",
-  "capturas": 12,
+  "generado_utc": "2026-12-18T18:31:00Z",
+  "fecha": "2026-12-18",
+  "captura_utc": "2026-12-18T18:30:56Z",
+  "capturas": 13,
   "primera_fecha": "2026-12-03",
   "fuente_geometria": "INEGI. Marco Geoestadístico, diciembre de 2025",
   "estaciones": {
@@ -15,10 +15,10 @@
     }
   },
   "validacion_precios": {
-    "fecha": "2026-12-17",
-    "leidas": 37391,
-    "validas": 37217,
-    "duplicados_identicos_descartados": 125,
+    "fecha": "2026-12-18",
+    "leidas": 37404,
+    "validas": 37229,
+    "duplicados_identicos_descartados": 126,
     "id_invalido": 0,
     "producto_desconocido": 0,
     "precio_no_numerico": 0,
@@ -28,21 +28,21 @@
   },
   "verificacion_pandas_sql": {
     "diesel": {
-      "pct_arriba_pandas": 12.88,
-      "pct_arriba_sql": 12.88,
+      "pct_arriba_pandas": 12.36,
+      "pct_arriba_sql": 12.36,
       "mediana_pandas": 27.0,
       "mediana_sql": 27.0,
-      "estaciones_pandas": 10456,
-      "estaciones_sql": 10456,
+      "estaciones_pandas": 10459,
+      "estaciones_sql": 10459,
       "coinciden": true
     },
     "premium": {
       "pct_arriba_pandas": null,
       "pct_arriba_sql": null,
-      "mediana_pandas": 28.84,
-      "mediana_sql": 28.84,
-      "estaciones_pandas": 12982,
-      "estaciones_sql": 12982,
+      "mediana_pandas": 28.85,
+      "mediana_sql": 28.85,
+      "estaciones_pandas": 12986,
+      "estaciones_sql": 12986,
       "coinciden": true
     },
     "regular": {
@@ -50,8 +50,8 @@
       "pct_arriba_sql": 14.17,
       "mediana_pandas": 23.99,
       "mediana_sql": 23.99,
-      "estaciones_pandas": 13779,
-      "estaciones_sql": 13779,
+      "estaciones_pandas": 13784,
+      "estaciones_sql": 13784,
       "coinciden": true
     }
   }
