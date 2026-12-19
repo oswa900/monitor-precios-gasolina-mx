@@ -1,8 +1,8 @@
 {
-  "generado_utc": "2026-12-18T18:31:00Z",
-  "fecha": "2026-12-18",
-  "captura_utc": "2026-12-18T18:30:56Z",
-  "capturas": 13,
+  "generado_utc": "2026-12-19T17:59:07Z",
+  "fecha": "2026-12-19",
+  "captura_utc": "2026-12-19T17:59:02Z",
+  "capturas": 14,
   "primera_fecha": "2026-12-03",
   "fuente_geometria": "INEGI. Marco Geoestadístico, diciembre de 2025",
   "estaciones": {
@@ -15,43 +15,43 @@
     }
   },
   "validacion_precios": {
-    "fecha": "2026-12-18",
-    "leidas": 37404,
-    "validas": 37229,
-    "duplicados_identicos_descartados": 126,
+    "fecha": "2026-12-19",
+    "leidas": 37413,
+    "validas": 37231,
+    "duplicados_identicos_descartados": 132,
     "id_invalido": 0,
     "producto_desconocido": 0,
     "precio_no_numerico": 0,
     "duplicado_en_conflicto": 20,
-    "fuera_de_rango": 18,
+    "fuera_de_rango": 19,
     "estacion_sin_ubicacion": 11
   },
   "verificacion_pandas_sql": {
     "diesel": {
-      "pct_arriba_pandas": 12.36,
-      "pct_arriba_sql": 12.36,
+      "pct_arriba_pandas": 12.09,
+      "pct_arriba_sql": 12.09,
       "mediana_pandas": 27.0,
       "mediana_sql": 27.0,
-      "estaciones_pandas": 10459,
-      "estaciones_sql": 10459,
+      "estaciones_pandas": 10461,
+      "estaciones_sql": 10461,
       "coinciden": true
     },
     "premium": {
       "pct_arriba_pandas": null,
       "pct_arriba_sql": null,
-      "mediana_pandas": 28.85,
-      "mediana_sql": 28.85,
-      "estaciones_pandas": 12986,
-      "estaciones_sql": 12986,
+      "mediana_pandas": 28.88,
+      "mediana_sql": 28.88,
+      "estaciones_pandas": 12985,
+      "estaciones_sql": 12985,
       "coinciden": true
     },
     "regular": {
-      "pct_arriba_pandas": 14.17,
-      "pct_arriba_sql": 14.17,
+      "pct_arriba_pandas": 14.59,
+      "pct_arriba_sql": 14.59,
       "mediana_pandas": 23.99,
       "mediana_sql": 23.99,
-      "estaciones_pandas": 13784,
-      "estaciones_sql": 13784,
+      "estaciones_pandas": 13785,
+      "estaciones_sql": 13785,
       "coinciden": true
     }
   }
