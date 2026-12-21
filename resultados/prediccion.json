@@ -1,6 +1,6 @@
 {
   "estado": "historial_insuficiente",
-  "capturas": 15,
+  "capturas": 16,
   "minimo": 56,
-  "mensaje": "Hay 15 de 56 capturas diarias necesarias. No se publica ningún pronóstico hasta poder evaluarlo contra los modelos base."
+  "mensaje": "Hay 16 de 56 capturas diarias necesarias. No se publica ningún pronóstico hasta poder evaluarlo contra los modelos base."
 }
